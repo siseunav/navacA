@@ -1,0 +1,1357 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20260731075148
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: powershell.exe -NoProfile -ExecutionPolicy Bypass -File I:\wsl\t-sv1.ps1
+프로세스 ID: 15860
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 I:\wsl\shiny\Console_2026-07-31_07-51-43.out입니다.
+========================================
+ PowerShell Transcript Started
+ Time : 07/31/2026 07:51:48
+ History  : I:\wsl\shiny\Console_2026-07-31_07-51-43.out
+========================================
+this [F12] press on key
+
+[07:51:52]  Time:00:00:01  Lines:4  Size:0.00 MB
+
+[07:51:54]  Time:00:00:02  Lines:4  Size:0.00 MB
+
+[07:51:55]  Time:00:00:03  Lines:4  Size:0.00 MB
+
+[07:51:56]  Time:00:00:04  Lines:4  Size:0.00 MB
+
+[07:51:57]  Time:00:00:05  Lines:5  Size:0.00 MB
+
+[07:51:58]  Time:00:00:06  Lines:5  Size:0.00 MB
+
+[07:51:59]  Time:00:00:07  Lines:5  Size:0.00 MB
+
+[07:52:00]  Time:00:00:08  Lines:5  Size:0.00 MB
+
+[07:52:01]  Time:00:00:09  Lines:6  Size:0.00 MB
+
+[07:52:02]  Time:00:00:10  Lines:6  Size:0.00 MB
+
+[07:52:03]  Time:00:00:11  Lines:6  Size:0.00 MB
+
+[07:52:04]  Time:00:00:12  Lines:6  Size:0.00 MB
+
+[07:52:05]  Time:00:00:13  Lines:7  Size:0.00 MB
+
+[07:52:06]  Time:00:00:14  Lines:7  Size:0.00 MB
+
+[07:52:07]  Time:00:00:15  Lines:7  Size:0.00 MB
+
+[07:52:08]  Time:00:00:16  Lines:7  Size:0.00 MB
+
+[07:52:09]  Time:00:00:18  Lines:8  Size:0.00 MB
+
+[07:52:10]  Time:00:00:19  Lines:8  Size:0.00 MB
+
+[07:52:11]  Time:00:00:20  Lines:8  Size:0.00 MB
+
+[07:52:12]  Time:00:00:21  Lines:8  Size:0.00 MB
+
+[07:52:14]  Time:00:00:22  Lines:9  Size:0.00 MB
+
+[07:52:15]  Time:00:00:23  Lines:9  Size:0.00 MB
+
+[07:52:16]  Time:00:00:24  Lines:9  Size:0.00 MB
+
+[07:52:17]  Time:00:00:25  Lines:9  Size:0.00 MB
+
+[07:52:18]  Time:00:00:26  Lines:10  Size:0.00 MB
+
+[07:52:19]  Time:00:00:27  Lines:10  Size:0.00 MB
+
+[07:52:20]  Time:00:00:28  Lines:10  Size:0.00 MB
+
+[07:52:21]  Time:00:00:29  Lines:10  Size:0.00 MB
+
+[07:52:22]  Time:00:00:30  Lines:11  Size:0.00 MB
+
+[07:52:23]  Time:00:00:31  Lines:11  Size:0.00 MB
+
+[07:52:24]  Time:00:00:32  Lines:11  Size:0.00 MB
+
+[07:52:25]  Time:00:00:33  Lines:11  Size:0.00 MB
+
+[07:52:26]  Time:00:00:34  Lines:12  Size:0.00 MB
+
+[07:52:27]  Time:00:00:35  Lines:12  Size:0.00 MB
+
+[07:52:28]  Time:00:00:37  Lines:12  Size:0.00 MB
+
+[07:52:29]  Time:00:00:38  Lines:12  Size:0.00 MB
+
+[07:52:30]  Time:00:00:39  Lines:13  Size:0.00 MB
+
+[07:52:31]  Time:00:00:40  Lines:13  Size:0.00 MB
+
+[07:52:33]  Time:00:00:41  Lines:13  Size:0.00 MB
+
+[07:52:34]  Time:00:00:42  Lines:13  Size:0.00 MB
+
+[07:52:35]  Time:00:00:43  Lines:14  Size:0.00 MB
+
+[07:52:36]  Time:00:00:44  Lines:14  Size:0.00 MB
+
+[07:52:37]  Time:00:00:45  Lines:14  Size:0.00 MB
+
+[07:52:38]  Time:00:00:46  Lines:14  Size:0.00 MB
+
+[07:52:39]  Time:00:00:47  Lines:15  Size:0.00 MB
+
+[07:52:40]  Time:00:00:48  Lines:15  Size:0.00 MB
+
+[07:52:41]  Time:00:00:49  Lines:15  Size:0.00 MB
+
+[07:52:42]  Time:00:00:50  Lines:15  Size:0.00 MB
+
+[07:52:43]  Time:00:00:51  Lines:16  Size:0.00 MB
+
+[07:52:44]  Time:00:00:52  Lines:16  Size:0.00 MB
+
+[07:52:45]  Time:00:00:54  Lines:16  Size:0.00 MB
+
+[07:52:46]  Time:00:00:55  Lines:16  Size:0.00 MB
+
+[07:52:47]  Time:00:00:56  Lines:17  Size:0.00 MB
+
+[07:52:49]  Time:00:00:57  Lines:17  Size:0.00 MB
+
+[07:52:50]  Time:00:00:58  Lines:17  Size:0.00 MB
+
+[07:52:51]  Time:00:00:59  Lines:17  Size:0.00 MB
+
+[07:52:52]  Time:00:01:00  Lines:18  Size:0.00 MB
+
+[07:52:53]  Time:00:01:01  Lines:18  Size:0.00 MB
+
+[07:52:54]  Time:00:01:02  Lines:18  Size:0.00 MB
+
+[07:52:55]  Time:00:01:03  Lines:18  Size:0.00 MB
+
+[07:52:56]  Time:00:01:04  Lines:19  Size:0.00 MB
+
+[07:52:57]  Time:00:01:05  Lines:19  Size:0.00 MB
+
+[07:52:58]  Time:00:01:06  Lines:19  Size:0.00 MB
+
+[07:52:59]  Time:00:01:07  Lines:19  Size:0.00 MB
+
+[07:53:00]  Time:00:01:08  Lines:20  Size:0.00 MB
+
+[07:53:01]  Time:00:01:09  Lines:20  Size:0.00 MB
+
+[07:53:02]  Time:00:01:11  Lines:20  Size:0.00 MB
+
+[07:53:03]  Time:00:01:12  Lines:20  Size:0.00 MB
+
+[07:53:05]  Time:00:01:13  Lines:21  Size:0.00 MB
+
+[07:53:06]  Time:00:01:14  Lines:21  Size:0.00 MB
+
+[07:53:07]  Time:00:01:15  Lines:21  Size:0.00 MB
+
+[07:53:08]  Time:00:01:16  Lines:21  Size:0.00 MB
+
+[07:53:09]  Time:00:01:17  Lines:22  Size:0.00 MB
+
+[07:53:10]  Time:00:01:18  Lines:22  Size:0.00 MB
+
+[07:53:11]  Time:00:01:19  Lines:22  Size:0.00 MB
+
+[07:53:12]  Time:00:01:20  Lines:22  Size:0.00 MB
+
+[07:53:13]  Time:00:01:21  Lines:23  Size:0.00 MB
+
+[07:53:14]  Time:00:01:22  Lines:23  Size:0.00 MB
+
+[07:53:15]  Time:00:01:23  Lines:23  Size:0.00 MB
+
+[07:53:16]  Time:00:01:24  Lines:23  Size:0.00 MB
+
+[07:53:17]  Time:00:01:26  Lines:24  Size:0.00 MB
+
+[07:53:18]  Time:00:01:27  Lines:24  Size:0.01 MB
+
+[07:53:19]  Time:00:01:28  Lines:24  Size:0.01 MB
+
+[07:53:21]  Time:00:01:29  Lines:24  Size:0.01 MB
+
+[07:53:22]  Time:00:01:30  Lines:25  Size:0.01 MB
+
+[07:53:23]  Time:00:01:31  Lines:25  Size:0.01 MB
+
+[07:53:24]  Time:00:01:32  Lines:25  Size:0.01 MB
+
+[07:53:25]  Time:00:01:33  Lines:25  Size:0.01 MB
+
+[07:53:26]  Time:00:01:34  Lines:26  Size:0.01 MB
+
+[07:53:27]  Time:00:01:35  Lines:26  Size:0.01 MB
+
+[07:53:28]  Time:00:01:36  Lines:26  Size:0.01 MB
+
+[07:53:29]  Time:00:01:37  Lines:26  Size:0.01 MB
+
+[07:53:30]  Time:00:01:38  Lines:27  Size:0.01 MB
+
+[07:53:31]  Time:00:01:39  Lines:27  Size:0.01 MB
+
+[07:53:32]  Time:00:01:40  Lines:27  Size:0.01 MB
+
+[07:53:33]  Time:00:01:42  Lines:27  Size:0.01 MB
+
+[07:53:34]  Time:00:01:43  Lines:28  Size:0.01 MB
+
+[07:53:35]  Time:00:01:44  Lines:28  Size:0.01 MB
+
+[07:53:36]  Time:00:01:45  Lines:28  Size:0.01 MB
+
+[07:53:38]  Time:00:01:46  Lines:28  Size:0.01 MB
+
+[07:53:39]  Time:00:01:47  Lines:29  Size:0.01 MB
+
+[07:53:40]  Time:00:01:48  Lines:29  Size:0.01 MB
+
+[07:53:41]  Time:00:01:49  Lines:29  Size:0.01 MB
+
+[07:53:42]  Time:00:01:50  Lines:29  Size:0.01 MB
+
+[07:53:43]  Time:00:01:51  Lines:30  Size:0.01 MB
+
+[07:53:44]  Time:00:01:52  Lines:30  Size:0.01 MB
+
+[07:53:45]  Time:00:01:53  Lines:30  Size:0.01 MB
+
+[07:53:46]  Time:00:01:54  Lines:30  Size:0.01 MB
+
+[07:53:47]  Time:00:01:55  Lines:31  Size:0.01 MB
+
+[07:53:48]  Time:00:01:56  Lines:31  Size:0.01 MB
+
+[07:53:49]  Time:00:01:57  Lines:31  Size:0.01 MB
+
+[07:53:50]  Time:00:01:58  Lines:31  Size:0.01 MB
+
+[07:53:51]  Time:00:02:00  Lines:32  Size:0.01 MB
+
+[07:53:52]  Time:00:02:01  Lines:32  Size:0.01 MB
+
+[07:53:53]  Time:00:02:02  Lines:32  Size:0.01 MB
+
+[07:53:54]  Time:00:02:03  Lines:32  Size:0.01 MB
+
+[07:53:56]  Time:00:02:04  Lines:33  Size:0.01 MB
+
+[07:53:57]  Time:00:02:05  Lines:33  Size:0.01 MB
+
+[07:53:58]  Time:00:02:06  Lines:33  Size:0.01 MB
+
+[07:53:59]  Time:00:02:07  Lines:33  Size:0.01 MB
+
+[07:54:00]  Time:00:02:08  Lines:34  Size:0.01 MB
+
+[07:54:01]  Time:00:02:09  Lines:34  Size:0.01 MB
+
+[07:54:02]  Time:00:02:10  Lines:34  Size:0.01 MB
+
+[07:54:03]  Time:00:02:11  Lines:34  Size:0.01 MB
+
+[07:54:04]  Time:00:02:12  Lines:35  Size:0.01 MB
+
+[07:54:05]  Time:00:02:13  Lines:35  Size:0.01 MB
+
+[07:54:06]  Time:00:02:14  Lines:35  Size:0.01 MB
+
+[07:54:07]  Time:00:02:15  Lines:35  Size:0.01 MB
+
+[07:54:08]  Time:00:02:17  Lines:36  Size:0.01 MB
+
+[07:54:09]  Time:00:02:18  Lines:36  Size:0.01 MB
+
+[07:54:10]  Time:00:02:19  Lines:36  Size:0.01 MB
+
+[07:54:12]  Time:00:02:20  Lines:36  Size:0.01 MB
+
+[07:54:13]  Time:00:02:21  Lines:37  Size:0.01 MB
+
+[07:54:14]  Time:00:02:22  Lines:37  Size:0.01 MB
+
+[07:54:15]  Time:00:02:23  Lines:37  Size:0.01 MB
+
+[07:54:16]  Time:00:02:24  Lines:37  Size:0.01 MB
+
+[07:54:17]  Time:00:02:25  Lines:38  Size:0.01 MB
+
+[07:54:18]  Time:00:02:26  Lines:38  Size:0.01 MB
+
+[07:54:19]  Time:00:02:27  Lines:38  Size:0.01 MB
+
+[07:54:20]  Time:00:02:28  Lines:38  Size:0.01 MB
+
+[07:54:21]  Time:00:02:29  Lines:39  Size:0.01 MB
+
+[07:54:22]  Time:00:02:30  Lines:39  Size:0.01 MB
+
+[07:54:23]  Time:00:02:31  Lines:39  Size:0.01 MB
+
+[07:54:24]  Time:00:02:32  Lines:39  Size:0.01 MB
+
+[07:54:25]  Time:00:02:34  Lines:40  Size:0.01 MB
+
+[07:54:26]  Time:00:02:35  Lines:40  Size:0.01 MB
+
+[07:54:27]  Time:00:02:36  Lines:40  Size:0.01 MB
+
+[07:54:29]  Time:00:02:37  Lines:40  Size:0.01 MB
+
+[07:54:30]  Time:00:02:38  Lines:41  Size:0.01 MB
+
+[07:54:31]  Time:00:02:39  Lines:41  Size:0.01 MB
+
+[07:54:32]  Time:00:02:40  Lines:41  Size:0.01 MB
+
+[07:54:33]  Time:00:02:41  Lines:41  Size:0.01 MB
+
+[07:54:34]  Time:00:02:42  Lines:42  Size:0.01 MB
+
+[07:54:35]  Time:00:02:43  Lines:42  Size:0.01 MB
+
+[07:54:36]  Time:00:02:44  Lines:42  Size:0.01 MB
+
+[07:54:37]  Time:00:02:45  Lines:42  Size:0.01 MB
+
+[07:54:38]  Time:00:02:46  Lines:43  Size:0.01 MB
+
+[07:54:39]  Time:00:02:47  Lines:43  Size:0.01 MB
+
+[07:54:40]  Time:00:02:48  Lines:43  Size:0.01 MB
+
+[07:54:41]  Time:00:02:50  Lines:43  Size:0.01 MB
+
+[07:54:42]  Time:00:02:51  Lines:44  Size:0.01 MB
+
+[07:54:43]  Time:00:02:52  Lines:44  Size:0.01 MB
+
+[07:54:45]  Time:00:02:53  Lines:44  Size:0.01 MB
+
+[07:54:46]  Time:00:02:54  Lines:44  Size:0.01 MB
+
+[07:54:47]  Time:00:02:55  Lines:45  Size:0.01 MB
+
+[07:54:48]  Time:00:02:56  Lines:45  Size:0.01 MB
+
+[07:54:49]  Time:00:02:57  Lines:45  Size:0.01 MB
+
+[07:54:50]  Time:00:02:58  Lines:45  Size:0.01 MB
+
+[07:54:51]  Time:00:02:59  Lines:46  Size:0.01 MB
+
+[07:54:52]  Time:00:03:00  Lines:46  Size:0.01 MB
+
+[07:54:53]  Time:00:03:01  Lines:46  Size:0.01 MB
+
+[07:54:54]  Time:00:03:02  Lines:46  Size:0.01 MB
+
+[07:54:55]  Time:00:03:03  Lines:47  Size:0.01 MB
+
+[07:54:56]  Time:00:03:04  Lines:47  Size:0.01 MB
+
+[07:54:57]  Time:00:03:06  Lines:47  Size:0.01 MB
+
+[07:54:58]  Time:00:03:07  Lines:47  Size:0.01 MB
+
+[07:54:59]  Time:00:03:08  Lines:48  Size:0.01 MB
+
+[07:55:00]  Time:00:03:09  Lines:48  Size:0.01 MB
+
+[07:55:01]  Time:00:03:10  Lines:48  Size:0.01 MB
+
+[07:55:03]  Time:00:03:11  Lines:48  Size:0.01 MB
+
+[07:55:04]  Time:00:03:12  Lines:49  Size:0.01 MB
+
+[07:55:05]  Time:00:03:13  Lines:49  Size:0.01 MB
+
+[07:55:06]  Time:00:03:14  Lines:49  Size:0.01 MB
+
+[07:55:07]  Time:00:03:15  Lines:49  Size:0.01 MB
+
+[07:55:08]  Time:00:03:16  Lines:50  Size:0.01 MB
+
+[07:55:09]  Time:00:03:17  Lines:50  Size:0.01 MB
+
+[07:55:10]  Time:00:03:18  Lines:50  Size:0.01 MB
+
+[07:55:11]  Time:00:03:19  Lines:50  Size:0.01 MB
+
+[07:55:12]  Time:00:03:20  Lines:51  Size:0.01 MB
+
+[07:55:13]  Time:00:03:21  Lines:51  Size:0.01 MB
+
+[07:55:14]  Time:00:03:22  Lines:51  Size:0.01 MB
+
+[07:55:15]  Time:00:03:24  Lines:51  Size:0.01 MB
+
+[07:55:16]  Time:00:03:25  Lines:52  Size:0.01 MB
+
+[07:55:17]  Time:00:03:26  Lines:52  Size:0.01 MB
+
+[07:55:19]  Time:00:03:27  Lines:52  Size:0.01 MB
+
+[07:55:20]  Time:00:03:28  Lines:52  Size:0.01 MB
+
+[07:55:21]  Time:00:03:29  Lines:53  Size:0.01 MB
+
+[07:55:22]  Time:00:03:30  Lines:53  Size:0.01 MB
+
+[07:55:23]  Time:00:03:31  Lines:53  Size:0.01 MB
+
+[07:55:24]  Time:00:03:32  Lines:53  Size:0.01 MB
+
+[07:55:25]  Time:00:03:33  Lines:54  Size:0.01 MB
+
+[07:55:26]  Time:00:03:34  Lines:54  Size:0.01 MB
+
+[07:55:27]  Time:00:03:35  Lines:54  Size:0.01 MB
+
+[07:55:28]  Time:00:03:36  Lines:54  Size:0.01 MB
+
+[07:55:29]  Time:00:03:37  Lines:55  Size:0.01 MB
+
+[07:55:30]  Time:00:03:38  Lines:55  Size:0.01 MB
+
+[07:55:31]  Time:00:03:39  Lines:55  Size:0.01 MB
+
+[07:55:32]  Time:00:03:40  Lines:55  Size:0.01 MB
+
+[07:55:33]  Time:00:03:42  Lines:56  Size:0.01 MB
+
+[07:55:34]  Time:00:03:43  Lines:56  Size:0.01 MB
+
+[07:55:35]  Time:00:03:44  Lines:56  Size:0.01 MB
+
+[07:55:37]  Time:00:03:45  Lines:56  Size:0.01 MB
+
+[07:55:38]  Time:00:03:46  Lines:57  Size:0.01 MB
+
+[07:55:39]  Time:00:03:47  Lines:57  Size:0.01 MB
+
+[07:55:40]  Time:00:03:48  Lines:57  Size:0.01 MB
+
+[07:55:41]  Time:00:03:49  Lines:57  Size:0.01 MB
+
+[07:55:42]  Time:00:03:50  Lines:58  Size:0.01 MB
+
+[07:55:43]  Time:00:03:51  Lines:58  Size:0.01 MB
+
+[07:55:44]  Time:00:03:52  Lines:58  Size:0.01 MB
+
+[07:55:45]  Time:00:03:53  Lines:58  Size:0.01 MB
+
+[07:55:46]  Time:00:03:54  Lines:59  Size:0.01 MB
+
+[07:55:47]  Time:00:03:55  Lines:59  Size:0.01 MB
+
+[07:55:48]  Time:00:03:56  Lines:59  Size:0.01 MB
+
+[07:55:49]  Time:00:03:58  Lines:59  Size:0.01 MB
+
+[07:55:50]  Time:00:03:59  Lines:60  Size:0.01 MB
+
+[07:55:51]  Time:00:04:00  Lines:60  Size:0.01 MB
+
+[07:55:52]  Time:00:04:01  Lines:60  Size:0.01 MB
+
+[07:55:54]  Time:00:04:02  Lines:60  Size:0.01 MB
+
+[07:55:55]  Time:00:04:03  Lines:61  Size:0.01 MB
+
+[07:55:56]  Time:00:04:04  Lines:61  Size:0.01 MB
+
+[07:55:57]  Time:00:04:05  Lines:61  Size:0.01 MB
+
+[07:55:58]  Time:00:04:06  Lines:61  Size:0.01 MB
+
+[07:55:59]  Time:00:04:07  Lines:62  Size:0.01 MB
+
+[07:56:00]  Time:00:04:08  Lines:62  Size:0.01 MB
+
+[07:56:01]  Time:00:04:09  Lines:62  Size:0.01 MB
+
+[07:56:02]  Time:00:04:10  Lines:62  Size:0.01 MB
+
+[07:56:03]  Time:00:04:11  Lines:63  Size:0.01 MB
+
+[07:56:04]  Time:00:04:12  Lines:63  Size:0.01 MB
+
+[07:56:05]  Time:00:04:13  Lines:63  Size:0.01 MB
+
+[07:56:06]  Time:00:04:14  Lines:63  Size:0.01 MB
+
+[07:56:07]  Time:00:04:15  Lines:64  Size:0.01 MB
+
+[07:56:08]  Time:00:04:17  Lines:64  Size:0.01 MB
+
+[07:56:09]  Time:00:04:18  Lines:64  Size:0.01 MB
+
+[07:56:10]  Time:00:04:19  Lines:64  Size:0.01 MB
+
+[07:56:11]  Time:00:04:20  Lines:65  Size:0.01 MB
+
+[07:56:13]  Time:00:04:21  Lines:65  Size:0.01 MB
+
+[07:56:14]  Time:00:04:22  Lines:65  Size:0.01 MB
+
+[07:56:15]  Time:00:04:23  Lines:65  Size:0.01 MB
+
+[07:56:16]  Time:00:04:24  Lines:66  Size:0.01 MB
+
+[07:56:17]  Time:00:04:25  Lines:66  Size:0.01 MB
+
+[07:56:18]  Time:00:04:26  Lines:66  Size:0.01 MB
+
+[07:56:19]  Time:00:04:27  Lines:66  Size:0.01 MB
+
+[07:56:20]  Time:00:04:28  Lines:67  Size:0.01 MB
+
+[07:56:21]  Time:00:04:29  Lines:67  Size:0.01 MB
+
+[07:56:22]  Time:00:04:30  Lines:67  Size:0.01 MB
+
+[07:56:23]  Time:00:04:31  Lines:67  Size:0.01 MB
+
+[07:56:24]  Time:00:04:32  Lines:68  Size:0.01 MB
+
+[07:56:25]  Time:00:04:33  Lines:68  Size:0.01 MB
+
+[07:56:26]  Time:00:04:34  Lines:68  Size:0.01 MB
+
+[07:56:27]  Time:00:04:35  Lines:68  Size:0.01 MB
+
+[07:56:28]  Time:00:04:37  Lines:69  Size:0.01 MB
+
+[07:56:29]  Time:00:04:38  Lines:69  Size:0.01 MB
+
+[07:56:30]  Time:00:04:39  Lines:69  Size:0.01 MB
+
+[07:56:32]  Time:00:04:40  Lines:69  Size:0.01 MB
+
+[07:56:33]  Time:00:04:41  Lines:70  Size:0.01 MB
+
+[07:56:34]  Time:00:04:42  Lines:70  Size:0.01 MB
+
+[07:56:35]  Time:00:04:43  Lines:70  Size:0.01 MB
+
+[07:56:36]  Time:00:04:44  Lines:70  Size:0.01 MB
+
+[07:56:37]  Time:00:04:45  Lines:71  Size:0.01 MB
+
+[07:56:38]  Time:00:04:46  Lines:71  Size:0.01 MB
+
+[07:56:39]  Time:00:04:47  Lines:71  Size:0.01 MB
+
+[07:56:40]  Time:00:04:48  Lines:71  Size:0.01 MB
+
+[07:56:41]  Time:00:04:49  Lines:72  Size:0.01 MB
+
+[07:56:42]  Time:00:04:50  Lines:72  Size:0.01 MB
+
+[07:56:43]  Time:00:04:51  Lines:72  Size:0.01 MB
+
+[07:56:44]  Time:00:04:52  Lines:72  Size:0.01 MB
+
+[07:56:45]  Time:00:04:53  Lines:73  Size:0.01 MB
+
+[07:56:46]  Time:00:04:55  Lines:73  Size:0.01 MB
+
+[07:56:47]  Time:00:04:56  Lines:73  Size:0.01 MB
+
+[07:56:48]  Time:00:04:57  Lines:73  Size:0.02 MB
+
+[07:56:50]  Time:00:04:58  Lines:74  Size:0.02 MB
+
+[07:56:51]  Time:00:04:59  Lines:74  Size:0.02 MB
+
+[07:56:52]  Time:00:05:00  Lines:74  Size:0.02 MB
+
+[07:56:53]  Time:00:05:01  Lines:74  Size:0.02 MB
+
+[07:56:54]  Time:00:05:02  Lines:75  Size:0.02 MB
+
+[07:56:55]  Time:00:05:03  Lines:75  Size:0.02 MB
+
+[07:56:56]  Time:00:05:04  Lines:75  Size:0.02 MB
+
+[07:56:57]  Time:00:05:05  Lines:75  Size:0.02 MB
+
+[07:56:58]  Time:00:05:06  Lines:76  Size:0.02 MB
+
+[07:56:59]  Time:00:05:07  Lines:76  Size:0.02 MB
+
+[07:57:00]  Time:00:05:08  Lines:76  Size:0.02 MB
+
+[07:57:01]  Time:00:05:09  Lines:76  Size:0.02 MB
+
+[07:57:02]  Time:00:05:10  Lines:77  Size:0.02 MB
+
+[07:57:03]  Time:00:05:12  Lines:77  Size:0.02 MB
+
+[07:57:04]  Time:00:05:13  Lines:77  Size:0.02 MB
+
+[07:57:05]  Time:00:05:14  Lines:77  Size:0.02 MB
+
+[07:57:07]  Time:00:05:15  Lines:78  Size:0.02 MB
+
+[07:57:08]  Time:00:05:16  Lines:78  Size:0.02 MB
+
+[07:57:09]  Time:00:05:17  Lines:78  Size:0.02 MB
+
+[07:57:10]  Time:00:05:18  Lines:78  Size:0.02 MB
+
+[07:57:11]  Time:00:05:19  Lines:79  Size:0.02 MB
+
+[07:57:12]  Time:00:05:20  Lines:79  Size:0.02 MB
+
+[07:57:13]  Time:00:05:21  Lines:79  Size:0.02 MB
+
+[07:57:14]  Time:00:05:22  Lines:79  Size:0.02 MB
+
+[07:57:15]  Time:00:05:23  Lines:80  Size:0.02 MB
+
+[07:57:16]  Time:00:05:24  Lines:80  Size:0.02 MB
+
+[07:57:17]  Time:00:05:25  Lines:80  Size:0.02 MB
+
+[07:57:18]  Time:00:05:26  Lines:80  Size:0.02 MB
+
+[07:57:19]  Time:00:05:27  Lines:81  Size:0.02 MB
+
+[07:57:20]  Time:00:05:28  Lines:81  Size:0.02 MB
+
+[07:57:21]  Time:00:05:30  Lines:81  Size:0.02 MB
+
+[07:57:22]  Time:00:05:31  Lines:81  Size:0.02 MB
+
+[07:57:23]  Time:00:05:32  Lines:82  Size:0.02 MB
+
+[07:57:25]  Time:00:05:33  Lines:82  Size:0.02 MB
+
+[07:57:26]  Time:00:05:34  Lines:82  Size:0.02 MB
+
+[07:57:27]  Time:00:05:35  Lines:82  Size:0.02 MB
+
+[07:57:28]  Time:00:05:36  Lines:83  Size:0.02 MB
+
+[07:57:29]  Time:00:05:37  Lines:83  Size:0.02 MB
+
+[07:57:30]  Time:00:05:38  Lines:83  Size:0.02 MB
+
+[07:57:31]  Time:00:05:39  Lines:83  Size:0.02 MB
+
+[07:57:32]  Time:00:05:40  Lines:84  Size:0.02 MB
+
+[07:57:33]  Time:00:05:41  Lines:84  Size:0.02 MB
+
+[07:57:34]  Time:00:05:42  Lines:84  Size:0.02 MB
+
+[07:57:35]  Time:00:05:43  Lines:84  Size:0.02 MB
+
+[07:57:36]  Time:00:05:44  Lines:85  Size:0.02 MB
+
+[07:57:37]  Time:00:05:46  Lines:85  Size:0.02 MB
+
+[07:57:38]  Time:00:05:47  Lines:85  Size:0.02 MB
+
+[07:57:39]  Time:00:05:48  Lines:85  Size:0.02 MB
+
+[07:57:40]  Time:00:05:49  Lines:86  Size:0.02 MB
+
+[07:57:42]  Time:00:05:50  Lines:86  Size:0.02 MB
+
+[07:57:43]  Time:00:05:51  Lines:86  Size:0.02 MB
+
+[07:57:44]  Time:00:05:52  Lines:86  Size:0.02 MB
+
+[07:57:45]  Time:00:05:53  Lines:87  Size:0.02 MB
+
+[07:57:46]  Time:00:05:54  Lines:87  Size:0.02 MB
+
+[07:57:47]  Time:00:05:55  Lines:87  Size:0.02 MB
+
+[07:57:48]  Time:00:05:56  Lines:87  Size:0.02 MB
+
+[07:57:49]  Time:00:05:57  Lines:88  Size:0.02 MB
+
+[07:57:50]  Time:00:05:58  Lines:88  Size:0.02 MB
+
+[07:57:51]  Time:00:05:59  Lines:88  Size:0.02 MB
+
+[07:57:52]  Time:00:06:00  Lines:88  Size:0.02 MB
+
+[07:57:53]  Time:00:06:01  Lines:89  Size:0.02 MB
+
+[07:57:54]  Time:00:06:03  Lines:89  Size:0.02 MB
+
+[07:57:55]  Time:00:06:04  Lines:89  Size:0.02 MB
+
+[07:57:56]  Time:00:06:05  Lines:89  Size:0.02 MB
+
+[07:57:58]  Time:00:06:06  Lines:90  Size:0.02 MB
+
+[07:57:59]  Time:00:06:07  Lines:90  Size:0.02 MB
+
+[07:58:00]  Time:00:06:08  Lines:90  Size:0.02 MB
+
+[07:58:01]  Time:00:06:09  Lines:90  Size:0.02 MB
+
+[07:58:02]  Time:00:06:10  Lines:91  Size:0.02 MB
+
+[07:58:03]  Time:00:06:11  Lines:91  Size:0.02 MB
+
+[07:58:04]  Time:00:06:12  Lines:91  Size:0.02 MB
+
+[07:58:05]  Time:00:06:13  Lines:91  Size:0.02 MB
+
+[07:58:06]  Time:00:06:14  Lines:92  Size:0.02 MB
+
+[07:58:07]  Time:00:06:15  Lines:92  Size:0.02 MB
+
+[07:58:08]  Time:00:06:16  Lines:92  Size:0.02 MB
+
+[07:58:09]  Time:00:06:17  Lines:92  Size:0.02 MB
+
+[07:58:10]  Time:00:06:19  Lines:93  Size:0.02 MB
+
+[07:58:11]  Time:00:06:20  Lines:93  Size:0.02 MB
+
+[07:58:12]  Time:00:06:21  Lines:93  Size:0.02 MB
+
+[07:58:14]  Time:00:06:22  Lines:93  Size:0.02 MB
+
+[07:58:15]  Time:00:06:23  Lines:94  Size:0.02 MB
+
+[07:58:16]  Time:00:06:24  Lines:94  Size:0.02 MB
+
+[07:58:17]  Time:00:06:25  Lines:94  Size:0.02 MB
+
+[07:58:18]  Time:00:06:26  Lines:94  Size:0.02 MB
+
+[07:58:19]  Time:00:06:27  Lines:95  Size:0.02 MB
+
+[07:58:20]  Time:00:06:28  Lines:95  Size:0.02 MB
+
+[07:58:21]  Time:00:06:29  Lines:95  Size:0.02 MB
+
+[07:58:22]  Time:00:06:30  Lines:95  Size:0.02 MB
+
+[07:58:23]  Time:00:06:31  Lines:96  Size:0.02 MB
+
+[07:58:24]  Time:00:06:32  Lines:96  Size:0.02 MB
+
+[07:58:25]  Time:00:06:33  Lines:96  Size:0.02 MB
+
+[07:58:26]  Time:00:06:34  Lines:96  Size:0.02 MB
+
+[07:58:27]  Time:00:06:35  Lines:97  Size:0.02 MB
+
+[07:58:28]  Time:00:06:37  Lines:97  Size:0.02 MB
+
+[07:58:29]  Time:00:06:38  Lines:97  Size:0.02 MB
+
+[07:58:30]  Time:00:06:39  Lines:97  Size:0.02 MB
+
+[07:58:32]  Time:00:06:40  Lines:98  Size:0.02 MB
+
+[07:58:33]  Time:00:06:41  Lines:98  Size:0.02 MB
+
+[07:58:34]  Time:00:06:42  Lines:98  Size:0.02 MB
+
+[07:58:35]  Time:00:06:43  Lines:98  Size:0.02 MB
+
+[07:58:36]  Time:00:06:44  Lines:99  Size:0.02 MB
+
+[07:58:37]  Time:00:06:45  Lines:99  Size:0.02 MB
+
+[07:58:38]  Time:00:06:46  Lines:99  Size:0.02 MB
+
+[07:58:39]  Time:00:06:47  Lines:99  Size:0.02 MB
+
+[07:58:40]  Time:00:06:48  Lines:100  Size:0.02 MB
+
+[07:58:41]  Time:00:06:49  Lines:100  Size:0.02 MB
+
+[07:58:42]  Time:00:06:50  Lines:100  Size:0.02 MB
+
+[07:58:43]  Time:00:06:51  Lines:100  Size:0.02 MB
+
+[07:58:44]  Time:00:06:52  Lines:101  Size:0.02 MB
+
+[07:58:45]  Time:00:06:53  Lines:101  Size:0.02 MB
+
+[07:58:46]  Time:00:06:55  Lines:101  Size:0.02 MB
+
+[07:58:47]  Time:00:06:56  Lines:101  Size:0.02 MB
+
+[07:58:48]  Time:00:06:57  Lines:102  Size:0.02 MB
+
+[07:58:50]  Time:00:06:58  Lines:102  Size:0.02 MB
+
+[07:58:51]  Time:00:06:59  Lines:102  Size:0.02 MB
+
+[07:58:52]  Time:00:07:00  Lines:102  Size:0.02 MB
+
+[07:58:53]  Time:00:07:01  Lines:103  Size:0.02 MB
+
+[07:58:54]  Time:00:07:02  Lines:103  Size:0.02 MB
+
+[07:58:55]  Time:00:07:03  Lines:103  Size:0.02 MB
+
+[07:58:56]  Time:00:07:04  Lines:103  Size:0.02 MB
+
+[07:58:57]  Time:00:07:05  Lines:104  Size:0.02 MB
+
+[07:58:58]  Time:00:07:06  Lines:104  Size:0.02 MB
+
+[07:58:59]  Time:00:07:07  Lines:104  Size:0.02 MB
+
+[07:59:00]  Time:00:07:08  Lines:104  Size:0.02 MB
+
+[07:59:01]  Time:00:07:09  Lines:105  Size:0.02 MB
+
+[07:59:02]  Time:00:07:10  Lines:105  Size:0.02 MB
+
+[07:59:03]  Time:00:07:11  Lines:105  Size:0.02 MB
+
+[07:59:04]  Time:00:07:12  Lines:105  Size:0.02 MB
+
+[07:59:05]  Time:00:07:14  Lines:106  Size:0.02 MB
+
+[07:59:06]  Time:00:07:15  Lines:106  Size:0.02 MB
+
+[07:59:07]  Time:00:07:16  Lines:106  Size:0.02 MB
+
+[07:59:09]  Time:00:07:17  Lines:106  Size:0.02 MB
+
+[07:59:10]  Time:00:07:18  Lines:107  Size:0.02 MB
+
+[07:59:11]  Time:00:07:19  Lines:107  Size:0.02 MB
+
+[07:59:12]  Time:00:07:20  Lines:107  Size:0.02 MB
+
+[07:59:13]  Time:00:07:21  Lines:107  Size:0.02 MB
+
+[07:59:14]  Time:00:07:22  Lines:108  Size:0.02 MB
+
+[07:59:15]  Time:00:07:23  Lines:108  Size:0.02 MB
+
+[07:59:16]  Time:00:07:24  Lines:108  Size:0.02 MB
+
+[07:59:17]  Time:00:07:25  Lines:108  Size:0.02 MB
+
+[07:59:18]  Time:00:07:26  Lines:109  Size:0.02 MB
+
+[07:59:19]  Time:00:07:27  Lines:109  Size:0.02 MB
+
+[07:59:21]  Time:00:07:29  Lines:109  Size:0.02 MB
+
+[07:59:22]  Time:00:07:30  Lines:109  Size:0.02 MB
+
+[07:59:23]  Time:00:07:31  Lines:110  Size:0.02 MB
+
+[07:59:24]  Time:00:07:32  Lines:110  Size:0.02 MB
+
+[07:59:25]  Time:00:07:33  Lines:110  Size:0.02 MB
+
+[07:59:26]  Time:00:07:34  Lines:110  Size:0.02 MB
+
+[07:59:27]  Time:00:07:35  Lines:111  Size:0.02 MB
+
+[07:59:28]  Time:00:07:36  Lines:111  Size:0.02 MB
+
+[07:59:29]  Time:00:07:37  Lines:111  Size:0.02 MB
+
+[07:59:30]  Time:00:07:38  Lines:111  Size:0.02 MB
+
+[07:59:31]  Time:00:07:40  Lines:112  Size:0.02 MB
+
+[07:59:32]  Time:00:07:41  Lines:112  Size:0.02 MB
+
+[07:59:33]  Time:00:07:42  Lines:112  Size:0.02 MB
+
+[07:59:34]  Time:00:07:43  Lines:112  Size:0.02 MB
+
+[07:59:36]  Time:00:07:44  Lines:113  Size:0.02 MB
+
+[07:59:37]  Time:00:07:45  Lines:113  Size:0.02 MB
+
+[07:59:38]  Time:00:07:46  Lines:113  Size:0.02 MB
+
+[07:59:39]  Time:00:07:47  Lines:113  Size:0.02 MB
+
+[07:59:40]  Time:00:07:48  Lines:114  Size:0.02 MB
+
+[07:59:41]  Time:00:07:49  Lines:114  Size:0.02 MB
+
+[07:59:42]  Time:00:07:50  Lines:114  Size:0.02 MB
+
+[07:59:43]  Time:00:07:51  Lines:114  Size:0.02 MB
+
+[07:59:44]  Time:00:07:52  Lines:115  Size:0.02 MB
+
+[07:59:45]  Time:00:07:53  Lines:115  Size:0.02 MB
+
+[07:59:46]  Time:00:07:54  Lines:115  Size:0.02 MB
+
+[07:59:47]  Time:00:07:55  Lines:115  Size:0.02 MB
+
+[07:59:48]  Time:00:07:56  Lines:116  Size:0.02 MB
+
+[07:59:49]  Time:00:07:57  Lines:116  Size:0.02 MB
+
+[07:59:50]  Time:00:07:59  Lines:116  Size:0.02 MB
+
+[07:59:51]  Time:00:08:00  Lines:116  Size:0.02 MB
+
+[07:59:53]  Time:00:08:01  Lines:117  Size:0.02 MB
+
+[07:59:54]  Time:00:08:02  Lines:117  Size:0.02 MB
+
+[07:59:55]  Time:00:08:03  Lines:117  Size:0.02 MB
+
+[07:59:56]  Time:00:08:04  Lines:117  Size:0.02 MB
+
+[07:59:57]  Time:00:08:05  Lines:118  Size:0.02 MB
+
+[07:59:58]  Time:00:08:06  Lines:118  Size:0.02 MB
+
+[07:59:59]  Time:00:08:08  Lines:118  Size:0.02 MB
+
+[08:00:00]  Time:00:08:09  Lines:118  Size:0.02 MB
+
+[08:00:01]  Time:00:08:10  Lines:119  Size:0.02 MB
+
+[08:00:03]  Time:00:08:11  Lines:119  Size:0.02 MB
+
+[08:00:04]  Time:00:08:12  Lines:119  Size:0.02 MB
+
+[08:00:05]  Time:00:08:13  Lines:119  Size:0.02 MB
+
+[08:00:06]  Time:00:08:14  Lines:120  Size:0.02 MB
+
+[08:00:07]  Time:00:08:15  Lines:120  Size:0.02 MB
+
+[08:00:08]  Time:00:08:16  Lines:120  Size:0.02 MB
+
+[08:00:09]  Time:00:08:17  Lines:120  Size:0.02 MB
+
+[08:00:10]  Time:00:08:18  Lines:121  Size:0.02 MB
+
+[08:00:11]  Time:00:08:19  Lines:121  Size:0.02 MB
+
+[08:00:12]  Time:00:08:20  Lines:121  Size:0.02 MB
+
+[08:00:13]  Time:00:08:21  Lines:121  Size:0.02 MB
+
+[08:00:14]  Time:00:08:22  Lines:122  Size:0.02 MB
+
+[08:00:15]  Time:00:08:23  Lines:122  Size:0.02 MB
+
+[08:00:16]  Time:00:08:24  Lines:122  Size:0.02 MB
+
+[08:00:17]  Time:00:08:25  Lines:122  Size:0.03 MB
+
+[08:00:18]  Time:00:08:27  Lines:123  Size:0.03 MB
+
+[08:00:19]  Time:00:08:28  Lines:123  Size:0.03 MB
+
+[08:00:20]  Time:00:08:29  Lines:123  Size:0.03 MB
+
+[08:00:21]  Time:00:08:30  Lines:123  Size:0.03 MB
+
+[08:00:23]  Time:00:08:31  Lines:124  Size:0.03 MB
+
+[08:00:24]  Time:00:08:32  Lines:124  Size:0.03 MB
+
+[08:00:25]  Time:00:08:33  Lines:124  Size:0.03 MB
+
+[08:00:26]  Time:00:08:34  Lines:124  Size:0.03 MB
+
+[08:00:27]  Time:00:08:35  Lines:125  Size:0.03 MB
+
+[08:00:28]  Time:00:08:36  Lines:125  Size:0.03 MB
+
+[08:00:29]  Time:00:08:37  Lines:125  Size:0.03 MB
+
+[08:00:30]  Time:00:08:38  Lines:125  Size:0.03 MB
+
+[08:00:31]  Time:00:08:39  Lines:126  Size:0.03 MB
+
+[08:00:32]  Time:00:08:40  Lines:126  Size:0.03 MB
+
+[08:00:33]  Time:00:08:41  Lines:126  Size:0.03 MB
+
+[08:00:34]  Time:00:08:42  Lines:126  Size:0.03 MB
+
+[08:00:35]  Time:00:08:43  Lines:127  Size:0.03 MB
+
+[08:00:36]  Time:00:08:44  Lines:127  Size:0.03 MB
+
+[08:00:38]  Time:00:08:46  Lines:127  Size:0.03 MB
+
+[08:00:39]  Time:00:08:47  Lines:127  Size:0.03 MB
+
+[08:00:40]  Time:00:08:48  Lines:128  Size:0.03 MB
+
+[08:00:41]  Time:00:08:49  Lines:128  Size:0.03 MB
+
+[08:00:42]  Time:00:08:50  Lines:128  Size:0.03 MB
+
+[08:00:43]  Time:00:08:51  Lines:128  Size:0.03 MB
+
+[08:00:44]  Time:00:08:52  Lines:129  Size:0.03 MB
+
+[08:00:45]  Time:00:08:53  Lines:129  Size:0.03 MB
+
+[08:00:46]  Time:00:08:54  Lines:129  Size:0.03 MB
+
+[08:00:47]  Time:00:08:55  Lines:129  Size:0.03 MB
+
+[08:00:48]  Time:00:08:56  Lines:130  Size:0.03 MB
+
+[08:00:49]  Time:00:08:57  Lines:130  Size:0.03 MB
+
+[08:00:50]  Time:00:08:58  Lines:130  Size:0.03 MB
+
+[08:00:52]  Time:00:09:00  Lines:130  Size:0.03 MB
+
+[08:00:53]  Time:00:09:01  Lines:131  Size:0.03 MB
+
+[08:00:54]  Time:00:09:02  Lines:131  Size:0.03 MB
+
+[08:00:55]  Time:00:09:03  Lines:131  Size:0.03 MB
+
+[08:00:56]  Time:00:09:04  Lines:131  Size:0.03 MB
+
+[08:00:57]  Time:00:09:05  Lines:132  Size:0.03 MB
+
+[08:00:58]  Time:00:09:06  Lines:132  Size:0.03 MB
+
+[08:00:59]  Time:00:09:07  Lines:132  Size:0.03 MB
+
+[08:01:00]  Time:00:09:08  Lines:132  Size:0.03 MB
+
+[08:01:01]  Time:00:09:09  Lines:133  Size:0.03 MB
+
+[08:01:02]  Time:00:09:10  Lines:133  Size:0.03 MB
+
+[08:01:03]  Time:00:09:12  Lines:133  Size:0.03 MB
+
+[08:01:04]  Time:00:09:13  Lines:133  Size:0.03 MB
+
+[08:01:05]  Time:00:09:14  Lines:134  Size:0.03 MB
+
+[08:01:07]  Time:00:09:15  Lines:134  Size:0.03 MB
+
+[08:01:08]  Time:00:09:16  Lines:134  Size:0.03 MB
+
+[08:01:09]  Time:00:09:17  Lines:134  Size:0.03 MB
+
+[08:01:10]  Time:00:09:18  Lines:135  Size:0.03 MB
+
+[08:01:11]  Time:00:09:19  Lines:135  Size:0.03 MB
+
+[08:01:12]  Time:00:09:20  Lines:135  Size:0.03 MB
+
+[08:01:13]  Time:00:09:21  Lines:135  Size:0.03 MB
+
+[08:01:14]  Time:00:09:22  Lines:136  Size:0.03 MB
+
+[08:01:15]  Time:00:09:23  Lines:136  Size:0.03 MB
+
+[08:01:16]  Time:00:09:24  Lines:136  Size:0.03 MB
+
+[08:01:17]  Time:00:09:25  Lines:136  Size:0.03 MB
+
+[08:01:18]  Time:00:09:26  Lines:137  Size:0.03 MB
+
+[08:01:20]  Time:00:09:28  Lines:137  Size:0.03 MB
+
+[08:01:21]  Time:00:09:29  Lines:137  Size:0.03 MB
+
+[08:01:22]  Time:00:09:30  Lines:137  Size:0.03 MB
+
+[08:01:23]  Time:00:09:31  Lines:138  Size:0.03 MB
+
+[08:01:24]  Time:00:09:32  Lines:138  Size:0.03 MB
+
+[08:01:25]  Time:00:09:33  Lines:138  Size:0.03 MB
+
+[08:01:26]  Time:00:09:34  Lines:138  Size:0.03 MB
+
+[08:01:27]  Time:00:09:35  Lines:139  Size:0.03 MB
+
+[08:01:28]  Time:00:09:36  Lines:139  Size:0.03 MB
+
+[08:01:29]  Time:00:09:37  Lines:139  Size:0.03 MB
+
+[08:01:30]  Time:00:09:38  Lines:139  Size:0.03 MB
+
+[08:01:31]  Time:00:09:40  Lines:140  Size:0.03 MB
+
+[08:01:32]  Time:00:09:41  Lines:140  Size:0.03 MB
+
+[08:01:34]  Time:00:09:42  Lines:140  Size:0.03 MB
+
+[08:01:35]  Time:00:09:43  Lines:140  Size:0.03 MB
+
+[08:01:36]  Time:00:09:44  Lines:141  Size:0.03 MB
+
+[08:01:37]  Time:00:09:45  Lines:141  Size:0.03 MB
+
+[08:01:38]  Time:00:09:46  Lines:141  Size:0.03 MB
+
+[08:01:39]  Time:00:09:47  Lines:141  Size:0.03 MB
+
+[08:01:40]  Time:00:09:48  Lines:142  Size:0.03 MB
+
+[08:01:41]  Time:00:09:49  Lines:142  Size:0.03 MB
+
+[08:01:42]  Time:00:09:50  Lines:142  Size:0.03 MB
+
+[08:01:43]  Time:00:09:51  Lines:142  Size:0.03 MB
+
+[08:01:44]  Time:00:09:52  Lines:143  Size:0.03 MB
+
+[08:01:45]  Time:00:09:53  Lines:143  Size:0.03 MB
+
+[08:01:46]  Time:00:09:54  Lines:143  Size:0.03 MB
+
+[08:01:47]  Time:00:09:56  Lines:143  Size:0.03 MB
+
+[08:01:48]  Time:00:09:57  Lines:144  Size:0.03 MB
+
+[08:01:49]  Time:00:09:58  Lines:144  Size:0.03 MB
+
+[08:01:51]  Time:00:09:59  Lines:144  Size:0.03 MB
+
+[08:01:52]  Time:00:10:00  Lines:144  Size:0.03 MB
+
+[08:01:53]  Time:00:10:01  Lines:145  Size:0.03 MB
+
+[08:01:54]  Time:00:10:02  Lines:145  Size:0.03 MB
+
+[08:01:55]  Time:00:10:03  Lines:145  Size:0.03 MB
+
+[08:01:56]  Time:00:10:04  Lines:145  Size:0.03 MB
+
+[08:01:57]  Time:00:10:05  Lines:146  Size:0.03 MB
+
+[08:01:58]  Time:00:10:06  Lines:146  Size:0.03 MB
+
+[08:01:59]  Time:00:10:08  Lines:146  Size:0.03 MB
+
+[08:02:00]  Time:00:10:09  Lines:146  Size:0.03 MB
+
+[08:02:01]  Time:00:10:10  Lines:147  Size:0.03 MB
+
+[08:02:03]  Time:00:10:11  Lines:147  Size:0.03 MB
+
+[08:02:04]  Time:00:10:12  Lines:147  Size:0.03 MB
+
+[08:02:05]  Time:00:10:13  Lines:147  Size:0.03 MB
+
+[08:02:06]  Time:00:10:14  Lines:148  Size:0.03 MB
+
+[08:02:07]  Time:00:10:15  Lines:148  Size:0.03 MB
+
+[08:02:08]  Time:00:10:16  Lines:148  Size:0.03 MB
+
+[08:02:09]  Time:00:10:17  Lines:148  Size:0.03 MB
+
+[08:02:10]  Time:00:10:18  Lines:149  Size:0.03 MB
+
+[08:02:11]  Time:00:10:19  Lines:149  Size:0.03 MB
+
+[08:02:12]  Time:00:10:20  Lines:149  Size:0.03 MB
+
+[08:02:13]  Time:00:10:21  Lines:149  Size:0.03 MB
+
+[08:02:14]  Time:00:10:23  Lines:150  Size:0.03 MB
+
+[08:02:15]  Time:00:10:24  Lines:150  Size:0.03 MB
+
+[08:02:16]  Time:00:10:25  Lines:150  Size:0.03 MB
+
+[08:02:18]  Time:00:10:26  Lines:150  Size:0.03 MB
+
+[08:02:19]  Time:00:10:27  Lines:151  Size:0.03 MB
+
+[08:02:20]  Time:00:10:28  Lines:151  Size:0.03 MB
+
+[08:02:21]  Time:00:10:29  Lines:151  Size:0.03 MB
+
+[08:02:22]  Time:00:10:30  Lines:151  Size:0.03 MB
+
+[08:02:23]  Time:00:10:31  Lines:152  Size:0.03 MB
+
+[08:02:24]  Time:00:10:32  Lines:152  Size:0.03 MB
+
+[08:02:25]  Time:00:10:33  Lines:152  Size:0.03 MB
+
+[08:02:26]  Time:00:10:35  Lines:152  Size:0.03 MB
+
+[08:02:27]  Time:00:10:36  Lines:153  Size:0.03 MB
+
+[08:02:28]  Time:00:10:37  Lines:153  Size:0.03 MB
+
+[08:02:29]  Time:00:10:38  Lines:153  Size:0.03 MB
+
+[08:02:31]  Time:00:10:39  Lines:153  Size:0.03 MB
+
+[08:02:32]  Time:00:10:40  Lines:154  Size:0.03 MB
+
+[08:02:33]  Time:00:10:41  Lines:154  Size:0.03 MB
+
+[08:02:34]  Time:00:10:42  Lines:154  Size:0.03 MB
+
+[08:02:35]  Time:00:10:43  Lines:154  Size:0.03 MB
+
+[08:02:36]  Time:00:10:44  Lines:155  Size:0.03 MB
+
+[08:02:37]  Time:00:10:45  Lines:155  Size:0.03 MB
+
+[08:02:38]  Time:00:10:46  Lines:155  Size:0.03 MB
+
+[08:02:39]  Time:00:10:47  Lines:155  Size:0.03 MB
+
+[08:02:40]  Time:00:10:48  Lines:156  Size:0.03 MB
+
+[08:02:41]  Time:00:10:49  Lines:156  Size:0.03 MB
+
+[08:02:42]  Time:00:10:51  Lines:156  Size:0.03 MB
+
+[08:02:43]  Time:00:10:52  Lines:156  Size:0.03 MB
+
+[08:02:44]  Time:00:10:53  Lines:157  Size:0.03 MB
+
+[08:02:46]  Time:00:10:54  Lines:157  Size:0.03 MB
+
+[08:02:47]  Time:00:10:55  Lines:157  Size:0.03 MB
+
+[08:02:48]  Time:00:10:56  Lines:157  Size:0.03 MB
+
+[08:02:49]  Time:00:10:57  Lines:158  Size:0.03 MB
+
+[08:02:50]  Time:00:10:58  Lines:158  Size:0.03 MB
+
+[08:02:51]  Time:00:10:59  Lines:158  Size:0.03 MB
+
+[08:02:52]  Time:00:11:00  Lines:158  Size:0.03 MB
+
+[08:02:54]  Time:00:11:01  Lines:159  Size:0.03 MB
+
+[08:02:55]  Time:00:11:03  Lines:159  Size:0.03 MB
+
+[08:02:56]  Time:00:11:04  Lines:159  Size:0.03 MB
+
+[08:02:57]  Time:00:11:05  Lines:159  Size:0.03 MB
+
+[08:02:58]  Time:00:11:07  Lines:160  Size:0.03 MB
+
+[08:02:59]  Time:00:11:08  Lines:160  Size:0.03 MB
+
+[08:03:00]  Time:00:11:09  Lines:160  Size:0.03 MB
+
+[08:03:02]  Time:00:11:10  Lines:160  Size:0.03 MB
+
+[08:03:03]  Time:00:11:11  Lines:161  Size:0.03 MB
+
+[08:03:04]  Time:00:11:12  Lines:161  Size:0.03 MB
+
+[08:03:05]  Time:00:11:13  Lines:161  Size:0.03 MB
+
+[08:03:06]  Time:00:11:14  Lines:161  Size:0.03 MB
+
+[08:03:07]  Time:00:11:15  Lines:162  Size:0.03 MB
+
+[08:03:08]  Time:00:11:16  Lines:162  Size:0.03 MB
+
+[08:03:09]  Time:00:11:17  Lines:162  Size:0.03 MB
+
+[08:03:10]  Time:00:11:18  Lines:162  Size:0.03 MB
+
+[08:03:12]  Time:00:11:20  Lines:163  Size:0.03 MB
+
+[08:03:13]  Time:00:11:21  Lines:163  Size:0.03 MB
+
+[08:03:14]  Time:00:11:22  Lines:163  Size:0.03 MB
+
+[08:03:15]  Time:00:11:23  Lines:163  Size:0.03 MB
+
+[08:03:16]  Time:00:11:24  Lines:164  Size:0.03 MB
+
+[08:03:17]  Time:00:11:26  Lines:164  Size:0.03 MB
+
+[08:03:18]  Time:00:11:27  Lines:164  Size:0.03 MB
+
+[08:03:19]  Time:00:11:28  Lines:164  Size:0.03 MB
+
+[08:03:21]  Time:00:11:29  Lines:165  Size:0.03 MB
+
+[08:03:22]  Time:00:11:30  Lines:165  Size:0.03 MB
+
+[08:03:23]  Time:00:11:31  Lines:165  Size:0.03 MB
+
+[08:03:24]  Time:00:11:32  Lines:165  Size:0.03 MB
+
+[08:03:25]  Time:00:11:33  Lines:166  Size:0.03 MB
+
+[08:03:26]  Time:00:11:34  Lines:166  Size:0.03 MB
+
+[08:03:27]  Time:00:11:35  Lines:166  Size:0.03 MB
+
+[08:03:29]  Time:00:11:37  Lines:166  Size:0.03 MB
+
+[08:03:30]  Time:00:11:38  Lines:167  Size:0.03 MB
+
+[08:03:31]  Time:00:11:39  Lines:167  Size:0.03 MB
+
+[08:03:32]  Time:00:11:40  Lines:167  Size:0.03 MB
+
+[08:03:33]  Time:00:11:41  Lines:167  Size:0.03 MB
+
+[08:03:34]  Time:00:11:42  Lines:168  Size:0.03 MB
+
+[08:03:35]  Time:00:11:44  Lines:168  Size:0.03 MB
+
+[08:03:36]  Time:00:11:45  Lines:168  Size:0.03 MB
+
+[08:03:37]  Time:00:11:46  Lines:168  Size:0.03 MB
+
+[08:03:39]  Time:00:11:47  Lines:169  Size:0.03 MB
+
+[08:03:40]  Time:00:11:48  Lines:169  Size:0.03 MB
+
+[08:03:41]  Time:00:11:49  Lines:169  Size:0.03 MB
+
+[08:03:42]  Time:00:11:50  Lines:169  Size:0.03 MB
+
+[08:03:43]  Time:00:11:51  Lines:170  Size:0.03 MB
+
+[08:03:44]  Time:00:11:52  Lines:170  Size:0.03 MB
