@@ -1,0 +1,342 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260731072025
+Username: LINUX-U54112123\SEU
+RunAs User: LINUX-U54112123\SEU
+Configuration Name: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+Host Application: powershell.exe -NoProfile -ExecutionPolicy Bypass -File I:\wsl\t-sv1.ps1
+Process ID: 10332
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is I:\wsl\shiny\Console_2026-07-31_07-20-15.out
+========================================
+ PowerShell Transcript Started
+ Time : 07/31/2026 07:20:25
+ History  : I:\wsl\shiny\Console_2026-07-31_07-20-15.out
+========================================
+this [F12] press on key
+
+[07:20:42]  Time:00:00:01  Lines:1  Size:0.00 MB
+
+[07:20:43]  Time:00:00:02  Lines:1  Size:0.00 MB
+
+[07:20:44]  Time:00:00:03  Lines:1  Size:0.00 MB
+
+[07:20:45]  Time:00:00:04  Lines:1  Size:0.00 MB
+
+[07:20:47]  Time:00:00:05  Lines:1  Size:0.00 MB
+
+[07:20:48]  Time:00:00:06  Lines:1  Size:0.00 MB
+
+[07:20:49]  Time:00:00:07  Lines:1  Size:0.00 MB
+
+[07:20:50]  Time:00:00:08  Lines:1  Size:0.00 MB
+
+[07:20:51]  Time:00:00:09  Lines:1  Size:0.00 MB
+
+[07:20:52]  Time:00:00:10  Lines:1  Size:0.00 MB
+
+[07:20:53]  Time:00:00:11  Lines:1  Size:0.00 MB
+
+[07:20:54]  Time:00:00:12  Lines:1  Size:0.00 MB
+
+[07:20:55]  Time:00:00:13  Lines:1  Size:0.00 MB
+
+[07:20:56]  Time:00:00:14  Lines:1  Size:0.00 MB
+
+[07:20:57]  Time:00:00:15  Lines:1  Size:0.00 MB
+
+[07:20:58]  Time:00:00:17  Lines:1  Size:0.00 MB
+
+[07:20:59]  Time:00:00:18  Lines:1  Size:0.00 MB
+
+[07:21:00]  Time:00:00:19  Lines:1  Size:0.00 MB
+
+[07:21:01]  Time:00:00:20  Lines:1  Size:0.00 MB
+
+[07:21:02]  Time:00:00:21  Lines:1  Size:0.00 MB
+
+[07:21:03]  Time:00:00:22  Lines:1  Size:0.00 MB
+
+[07:21:04]  Time:00:00:23  Lines:1  Size:0.00 MB
+
+[07:21:05]  Time:00:00:24  Lines:1  Size:0.00 MB
+
+[07:21:07]  Time:00:00:25  Lines:1  Size:0.00 MB
+
+[07:21:08]  Time:00:00:26  Lines:1  Size:0.00 MB
+
+[07:21:09]  Time:00:00:27  Lines:1  Size:0.00 MB
+
+[07:21:10]  Time:00:00:28  Lines:1  Size:0.00 MB
+
+[07:21:11]  Time:00:00:29  Lines:1  Size:0.00 MB
+
+[07:21:12]  Time:00:00:30  Lines:1  Size:0.00 MB
+
+[07:21:13]  Time:00:00:31  Lines:1  Size:0.00 MB
+
+[07:21:14]  Time:00:00:32  Lines:1  Size:0.00 MB
+
+[07:21:15]  Time:00:00:33  Lines:1  Size:0.00 MB
+
+[07:21:16]  Time:00:00:34  Lines:1  Size:0.00 MB
+
+[07:21:17]  Time:00:00:35  Lines:1  Size:0.00 MB
+
+[07:21:18]  Time:00:00:37  Lines:1  Size:0.00 MB
+
+[07:21:19]  Time:00:00:38  Lines:1  Size:0.00 MB
+
+[07:21:20]  Time:00:00:39  Lines:1  Size:0.00 MB
+
+[07:21:21]  Time:00:00:40  Lines:1  Size:0.00 MB
+
+[07:21:22]  Time:00:00:41  Lines:1  Size:0.00 MB
+
+[07:21:23]  Time:00:00:42  Lines:1  Size:0.00 MB
+
+[07:21:24]  Time:00:00:43  Lines:1  Size:0.00 MB
+
+[07:21:26]  Time:00:00:44  Lines:1  Size:0.00 MB
+
+[07:21:27]  Time:00:00:45  Lines:1  Size:0.00 MB
+
+[07:21:28]  Time:00:00:46  Lines:1  Size:0.00 MB
+
+[07:21:29]  Time:00:00:47  Lines:1  Size:0.00 MB
+
+[07:21:30]  Time:00:00:48  Lines:1  Size:0.00 MB
+
+[07:21:31]  Time:00:00:49  Lines:1  Size:0.00 MB
+
+[07:21:32]  Time:00:00:50  Lines:1  Size:0.00 MB
+
+[07:21:33]  Time:00:00:51  Lines:1  Size:0.00 MB
+
+[07:21:34]  Time:00:00:52  Lines:1  Size:0.00 MB
+
+[07:21:35]  Time:00:00:53  Lines:1  Size:0.00 MB
+
+[07:21:36]  Time:00:00:55  Lines:1  Size:0.00 MB
+
+[07:21:37]  Time:00:00:56  Lines:1  Size:0.00 MB
+
+[07:21:38]  Time:00:00:57  Lines:1  Size:0.00 MB
+
+[07:21:39]  Time:00:00:58  Lines:1  Size:0.00 MB
+
+[07:21:40]  Time:00:00:59  Lines:1  Size:0.00 MB
+
+[07:21:41]  Time:00:01:00  Lines:1  Size:0.00 MB
+
+[07:21:43]  Time:00:01:01  Lines:1  Size:0.00 MB
+
+[07:21:44]  Time:00:01:02  Lines:1  Size:0.00 MB
+
+[07:21:45]  Time:00:01:03  Lines:1  Size:0.00 MB
+
+[07:21:46]  Time:00:01:04  Lines:1  Size:0.00 MB
+
+[07:21:47]  Time:00:01:05  Lines:1  Size:0.00 MB
+
+[07:21:48]  Time:00:01:06  Lines:1  Size:0.00 MB
+
+[07:21:49]  Time:00:01:07  Lines:1  Size:0.00 MB
+
+[07:21:50]  Time:00:01:08  Lines:1  Size:0.00 MB
+
+[07:21:51]  Time:00:01:09  Lines:1  Size:0.00 MB
+
+[07:21:52]  Time:00:01:11  Lines:1  Size:0.00 MB
+
+[07:21:53]  Time:00:01:12  Lines:1  Size:0.00 MB
+
+[07:21:54]  Time:00:01:13  Lines:1  Size:0.00 MB
+
+[07:21:55]  Time:00:01:14  Lines:1  Size:0.00 MB
+
+[07:21:56]  Time:00:01:15  Lines:1  Size:0.00 MB
+
+[07:21:58]  Time:00:01:16  Lines:1  Size:0.00 MB
+
+[07:21:59]  Time:00:01:17  Lines:1  Size:0.00 MB
+
+[07:22:00]  Time:00:01:18  Lines:1  Size:0.00 MB
+
+[07:22:01]  Time:00:01:19  Lines:1  Size:0.00 MB
+
+[07:22:02]  Time:00:01:20  Lines:1  Size:0.00 MB
+
+[07:22:03]  Time:00:01:21  Lines:1  Size:0.00 MB
+
+[07:22:04]  Time:00:01:22  Lines:1  Size:0.00 MB
+
+[07:22:05]  Time:00:01:23  Lines:1  Size:0.00 MB
+
+[07:22:06]  Time:00:01:24  Lines:1  Size:0.00 MB
+
+[07:22:07]  Time:00:01:25  Lines:1  Size:0.00 MB
+
+[07:22:08]  Time:00:01:27  Lines:1  Size:0.00 MB
+
+[07:22:09]  Time:00:01:28  Lines:1  Size:0.00 MB
+
+[07:22:10]  Time:00:01:29  Lines:1  Size:0.01 MB
+
+[07:22:11]  Time:00:01:30  Lines:1  Size:0.01 MB
+
+[07:22:12]  Time:00:01:31  Lines:1  Size:0.01 MB
+
+[07:22:14]  Time:00:01:32  Lines:1  Size:0.01 MB
+
+[07:22:15]  Time:00:01:33  Lines:1  Size:0.01 MB
+
+[07:22:16]  Time:00:01:34  Lines:1  Size:0.01 MB
+
+[07:22:17]  Time:00:01:35  Lines:1  Size:0.01 MB
+
+[07:22:18]  Time:00:01:36  Lines:1  Size:0.01 MB
+
+[07:22:19]  Time:00:01:37  Lines:1  Size:0.01 MB
+
+[07:22:20]  Time:00:01:38  Lines:1  Size:0.01 MB
+
+[07:22:21]  Time:00:01:39  Lines:1  Size:0.01 MB
+
+[07:22:22]  Time:00:01:40  Lines:1  Size:0.01 MB
+
+[07:22:23]  Time:00:01:41  Lines:1  Size:0.01 MB
+
+[07:22:24]  Time:00:01:42  Lines:1  Size:0.01 MB
+
+[07:22:25]  Time:00:01:43  Lines:1  Size:0.01 MB
+
+[07:22:26]  Time:00:01:45  Lines:1  Size:0.01 MB
+
+[07:22:27]  Time:00:01:46  Lines:1  Size:0.01 MB
+
+[07:22:28]  Time:00:01:47  Lines:1  Size:0.01 MB
+
+[07:22:29]  Time:00:01:48  Lines:1  Size:0.01 MB
+
+[07:22:30]  Time:00:01:49  Lines:1  Size:0.01 MB
+
+[07:22:31]  Time:00:01:50  Lines:1  Size:0.01 MB
+
+[07:22:32]  Time:00:01:51  Lines:1  Size:0.01 MB
+
+[07:22:34]  Time:00:01:52  Lines:1  Size:0.01 MB
+
+[07:22:35]  Time:00:01:53  Lines:1  Size:0.01 MB
+
+[07:22:36]  Time:00:01:54  Lines:1  Size:0.01 MB
+
+[07:22:37]  Time:00:01:55  Lines:1  Size:0.01 MB
+
+[07:22:38]  Time:00:01:56  Lines:1  Size:0.01 MB
+
+[07:22:39]  Time:00:01:57  Lines:1  Size:0.01 MB
+
+[07:22:40]  Time:00:01:58  Lines:1  Size:0.01 MB
+
+[07:22:41]  Time:00:01:59  Lines:1  Size:0.01 MB
+
+[07:22:42]  Time:00:02:00  Lines:1  Size:0.01 MB
+
+[07:22:43]  Time:00:02:01  Lines:1  Size:0.01 MB
+
+[07:22:44]  Time:00:02:02  Lines:1  Size:0.01 MB
+
+[07:22:45]  Time:00:02:04  Lines:1  Size:0.01 MB
+
+[07:22:46]  Time:00:02:05  Lines:1  Size:0.01 MB
+
+[07:22:47]  Time:00:02:06  Lines:1  Size:0.01 MB
+
+[07:22:48]  Time:00:02:07  Lines:1  Size:0.01 MB
+
+[07:22:49]  Time:00:02:08  Lines:1  Size:0.01 MB
+
+[07:22:50]  Time:00:02:09  Lines:1  Size:0.01 MB
+
+[07:22:51]  Time:00:02:10  Lines:1  Size:0.01 MB
+
+[07:22:53]  Time:00:02:11  Lines:1  Size:0.01 MB
+
+[07:22:54]  Time:00:02:12  Lines:1  Size:0.01 MB
+
+[07:22:55]  Time:00:02:13  Lines:1  Size:0.01 MB
+
+[07:22:56]  Time:00:02:14  Lines:1  Size:0.01 MB
+
+[07:22:57]  Time:00:02:15  Lines:1  Size:0.01 MB
+
+[07:22:58]  Time:00:02:16  Lines:1  Size:0.01 MB
+
+[07:22:59]  Time:00:02:17  Lines:1  Size:0.01 MB
+
+[07:23:00]  Time:00:02:18  Lines:1  Size:0.01 MB
+
+[07:23:01]  Time:00:02:19  Lines:1  Size:0.01 MB
+
+[07:23:02]  Time:00:02:20  Lines:1  Size:0.01 MB
+
+[07:23:03]  Time:00:02:21  Lines:1  Size:0.01 MB
+
+[07:23:04]  Time:00:02:23  Lines:1  Size:0.01 MB
+
+[07:23:05]  Time:00:02:24  Lines:1  Size:0.01 MB
+
+[07:23:06]  Time:00:02:25  Lines:1  Size:0.01 MB
+
+[07:23:07]  Time:00:02:26  Lines:1  Size:0.01 MB
+
+[07:23:08]  Time:00:02:27  Lines:1  Size:0.01 MB
+
+[07:23:10]  Time:00:02:28  Lines:1  Size:0.01 MB
+
+[07:23:11]  Time:00:02:30  Lines:1  Size:0.01 MB
+
+[07:23:12]  Time:00:02:31  Lines:1  Size:0.01 MB
+
+[07:23:13]  Time:00:02:32  Lines:1  Size:0.01 MB
+
+[07:23:14]  Time:00:02:33  Lines:1  Size:0.01 MB
+
+[07:23:15]  Time:00:02:34  Lines:1  Size:0.01 MB
+
+[07:23:16]  Time:00:02:35  Lines:1  Size:0.01 MB
+
+[07:23:17]  Time:00:02:36  Lines:1  Size:0.01 MB
+
+[07:23:19]  Time:00:02:37  Lines:1  Size:0.01 MB
+
+[07:23:20]  Time:00:02:38  Lines:1  Size:0.01 MB
+
+[07:23:21]  Time:00:02:39  Lines:1  Size:0.01 MB
+
+[07:23:22]  Time:00:02:40  Lines:1  Size:0.01 MB
+
+[07:23:23]  Time:00:02:41  Lines:1  Size:0.01 MB
+
+[07:23:24]  Time:00:02:42  Lines:1  Size:0.01 MB
+
+[07:23:25]  Time:00:02:43  Lines:1  Size:0.01 MB
+
+[07:23:26]  Time:00:02:44  Lines:1  Size:0.01 MB
+
+[07:23:27]  Time:00:02:45  Lines:1  Size:0.01 MB
+PS>TerminatingError(): "파이프라인이 중지되었습니다."
+**********************
+Windows PowerShell transcript end
+End time: 20260731072327
+**********************
