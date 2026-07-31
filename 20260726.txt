@@ -1,0 +1,46 @@
+#예를 들어 차단(BLOCK)만 보기:
+Get-Content "I:\wsl\t-t-sea.log" -Wait |
+Select-String "BLOCK"
+#또는 IP 정보만 보기:
+Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Wait |
+Select-String "IP :"
+#전체 로그(처음부터 끝까지) + 실시간 추적
+Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Encoding UTF8 -Wait
+#로그 전체를 한 번 출력한 후 실시간 추적
+Clear-Host
+Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Encoding UTF8
+Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Encoding UTF8 -Wait -Tail 0
+#로그 파일을 새로고침하며 전체 보기(5초마다)
+while ($true)
+{
+    Clear-Host
+    Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Encoding UTF8
+    Start-Sleep 5
+}
+#로그 파일을 less처럼 페이지 단위로 보기
+Get-Content "드라이브명(대문자래이):\(경로)\t-t-sea.log" -Encoding UTF8 | Out-Host -Paging
+#로그 파일의 전체 내용을 표시한 뒤, 이후 새로 기록되는 로그를 실시간으로 이어서 출력
+Clear-Host
+Get-Content "I:\wsl\t-t-sea.log" -Encoding UTF8 -Wait
+
+#윈도우 스케쥴 등록을 해보재이.
+$action = New-ScheduledTaskAction `
+    -Execute "powershell.exe" `
+    -Argument '-ExecutionPolicy Bypass -WindowStyle Hidden -File "드라이브명(대문자래이):\(경로)\pip_t-t_sea.ps1"'
+
+$trigger = New-ScheduledTaskTrigger -AtStartup
+
+Register-ScheduledTask `
+    -TaskName "NAVac IP Monitor" `
+    -Action $action `
+    -Trigger $trigger `
+    -RunLevel Highest `
+    -Force
+#이제 재부팅하면 자동으로 실행됩니다.
+#등록확인
+Get-ScheduledTask -TaskName "NAVac IP Monitor"
+#수동 실행
+Start-ScheduledTask -TaskName "NAVac IP Monitor"
+#삭제 
+Unregister-ScheduledTask -TaskName "NAVac IP Monitor" -Confirm:$false
+
