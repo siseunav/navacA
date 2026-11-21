@@ -1,0 +1,201 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261102181836
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+프로세스 ID: 11548
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-02_18-18-31.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/02/2026 18:18:36
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-02_18-18-31.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'./ire4.ps1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'./ire4.ps1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+CD : 'K:\wsl\KFC' 경로는 존재하지 않으므로 찾을 수 없습니다.
+위치 줄:1 문자:1
++ CD KFC
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (K:\wsl\KFC:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+CD : 'K:\wsl\KFC' 경로는 존재하지 않으므로 찾을 수 없습니다.
+위치 줄:1 문자:1
++ CD KFC
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (K:\wsl\KFC:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+cd : 'K:\wsl\kfc' 경로는 존재하지 않으므로 찾을 수 없습니다.
+위치 줄:1 문자:1
++ cd kfc
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (K:\wsl\kfc:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+cd : 'K:\wsl\kfc' 경로는 존재하지 않으므로 찾을 수 없습니다.
+위치 줄:1 문자:1
++ cd kfc
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (K:\wsl\kfc:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+d-----      2026-10-23   오전 7:11                shiny
+-a----      2026-10-23   오전 7:19            122 t-t-sea.log
+-a----      2026-11-02   오전 7:56           6945 sunshiny0.ps1
+-a----      2026-11-02   오전 8:00           1671 TTbl0ck.ps1
+-a----      2026-11-02   오후 1:34           6563 sunOOshiny.ps1
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'./ire4.ps1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'./ire4.ps1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\kfc
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----      2026-10-25   오전 2:45          32897 amdgpu-install-31.60.316000-1.el9.noarch.rpm
+-a----      2026-10-31   오후 9:55        1354811 ANA.XLSM
+-a----      2026-11-01   오전 5:34           2423 PARIUE.TXT
+-a----      2026-11-01   오전 5:53        1327616 IU-V1.xls
+-a----      2026-11-01   오후 1:28        2378240 K.XLX.xls
+-a----      2026-11-01   오후 4:04        1331200 IUE0.xls
+-a----      2026-11-02   오전 3:20          40043 SE3.xlsx
+-a----      2026-11-02   오후 1:30         169984 IUE0.xlsx
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 122.35.40.80
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG POWERCOMM
+ORG       : LG POWERCOMM
+ASN       : 17858
+Latitude  : 37.5660055
+Longitude : 126.9784288
+Timezone  : Asia/Seoul
+Original IP : 122.35.40.80
+SHA-256     : b2dd443e23f908a4e8e8590237645fc9a061194af61606c26fc18336666dacb1
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5660055
+Longitude : 126.9784288
+https://www.google.com/maps?q=37.5660055,126.9784288
+IP        : 122.35.40.80
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Seongnam-si
+Postal    : 135
+Latitude  : 37.377
+Longitude : 127.1091
+Timezone  : Asia/Seoul
+IP          : 122.35.40.80
+Country     : KR
+Region      : Seoul
+City        : Seoul
+Postal      : 03141
+Coordinates : 37.5660,126.9784
+Timezone    : Asia/Seoul
+ORG / ASN   : AS17858 LG POWERCOMM
+IP        : 122.35.40.80
+Country   : South Korea
+Region    : Seoul
+City      : Yongsan-dong (Hangang-daero)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 122.35.40.80
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04389
+Latitude  : 37.52377
+Longitude : 126.96348
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ \u003c!DOCTYPE html\u003e\n\u003chtml lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"\u003e\n  \u003chead\u003e\u003cscript src=\"/ron-so-vs-till-Macduffe-Malc-But-minue-den-powrd\" async\u003e\u003c/script\u003e\n    \u003cmeta charset=\"utf-8\" /\u003e\n\u003cmeta name=\"description\" content=\"Find flights, parking, dining, shopping and transportation information at Boston Logan International Airport (BOS). Plan your Logan experience today!\" /\u003e\n\u003clink rel=\"canonical\" href=\"https://www.massport.com/logan-airport\" /\u003e\n\u003clink rel=\"shortlink\" href=\"https://www.massport.com/node/5906\" /\u003e\n\u003cmeta property=\"og:site_name\" content=\"Massport\" /\u003e\n\u003cmeta property=\"og:url\" content=\"https://www.massport.com/logan-airport\" /\u003e\n\u003cmeta property=\"og:title\" content=\"Boston Logan International Airport | Massport\" /\u003e\n\u003cmeta name=\"Generator\" content=\"Drupal 11 (https://www.drupal.org)\" /\u003e\n\u003cmeta name=\"MobileOptimized\" content=\"width\" /\u003e\n\u003cmeta name=\"HandheldFriendly\" content=\"true\" /\u003e\n\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" /\u003e\n\u003clink rel=\"icon\" href=\"/themes/custom/massport/favicon.ico\" type=\"image/vnd.microsoft.icon\" /\u003e\n\n    \u003ctitle\u003eBoston Logan International Airport | Massport\u003c/title\u003e\n        \u003clink rel=\"preconnect\" href=\"https://fonts.googleapis.com\"\u003e\n    \u003clink rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin\u003e\n    \u003clink rel=\"preload\" as=\"style\"\n      href=\"https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700\u0026family=Work+Sans:wght@700\u0026display=swap\"\n      onload=\"this.onload=null;this.rel=\u0027stylesheet\u0027\"\u003e\n    \u003cnoscript\u003e\n      \u003clink rel=\"stylesheet\"\n        href=\"https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700\u0026family=Work+Sans:wght@700\u0026display=swap\"\u003e\n    \u003c/noscript\u003e\n    \u003clink rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_w6csxTmw1jaQgik3pM7TLsWAWi_bVX7-vYGVu3Tpspo.css?delta=0\u0026amp;language=en\u0026amp;theme=massport\u0026amp;include=eJxFi1EKwzAMxS5k4jO9LG6a4TTGTtru9oONsR8JBHoMFy6-DJrwxE1tc3Thr6gjwoZPrjoylAyO6rA9ftO_pHXYytpil0LxiimdM0LobHIFf5j6KEvlDZzXLfU\" /\u003e\n\u003clink rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_HEa9xmcAG7J5iJ8DTcgRv38PYg_vZf6rMdnfuhtab3s.css?delta=1\u0026amp;language=en\u0026amp;theme=massport\u0026amp;include=eJxFi1EKwzAMxS5k4jO9LG6a4TTGTtru9oONsR8JBHoMFy6-DJrwxE1tc3Thr6gjwoZPrjoylAyO6rA9ftO_pHXYytpil0LxiimdM0LobHIFf5j6KEvlDZzXLfU\" /\u003e\n\n    \u003cscript type=\"application/json\" data-drupal-selector=\"drupal-settings-json\"\u003e{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/5906\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\"},\"pluralDelimiter\":\"\\u0003\",\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"suppressDeprecationErrors\":true,\"ajaxPageState\":{\"libraries\":\"eJx1z1EOgzAIBuALVTmSwYnYSaWB1m23n5sParK9QPggfwKrslBXkIG3Evg6t3jH5xVTiKNhIthbSOie1QogmWa0mexkQlaaG5pWJ_nnjdFo5NOxZ9EeJWxxyIZ5chisZpT2kLYuufYSfaLhczjHhbsthWzFEnVx-IXBX14oQY9OYY30cPjW_dEzJB2q0Bts63Ee\",\"theme\":\"massport\",\"theme_token\":null},\"ajaxTrustedUrl\":{\"https:\\/\\/park.massport.com\\/book\\/BOS\\/Parking\":true,\"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM\":true},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_environment\":false},\"tagIds\":[\"GTM-KBM2DG8\"]},\"views\":{\"ajax_path\":\"\\/views\\/ajax\",\"ajaxViews\":{\"views_dom_id:12f7f897bb7b9ba2873570374a50a4bc64c03db30c9ecbbc9c5ffc15fb862067\":{\"view_name\":\"news_article_cards\",\"view_display_id\":\"block_related\",\"view_args\":\"5906\\/5906\",\"view_path\":\"\\/node\\/5906\",\"view_base_path\":null,\"view_dom_id\":\"12f7f897bb7b9ba2873570374a50a4bc64c03db30c9ecbbc9c5ffc15fb862067\",\"pager_element\":0,\"viewsreference\":{\"compressed\":\"eJxlkN0KgzAMRt-l114Ijv34KmOUzMYukEapcUPEd1-Lm8J20YvT830JZDYOFEw9G4h-DChqahmZC8MUaIOubQfcqAeP8QtKyrjCUhgUuDM6m9JK4gdTX2-5ENNkmx7pZHXqUyF_go_QP8xvgFzSVVkd_wyD-KZzuY6y25aQnRUIWawQsclG8DXsuYhPGqiTz4bL4XTOO9YGKQbrkPM5yuUNI61jjg\"}}}},\"massportAlerts\":{\"refreshEndpoint\":\"\\/massport-alerts\\/carousel\",\"refreshInterval\":15000,\"automaticRefresh\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"ccf98d403bcf193035cef480f55242fdda912ae99e43eb4722dd8fe9c07bf14e\"}}\u003c/script\u003e\n\u003cscript src=\"/sites/default/files/js/js_OGnIwUfuMWHBV_rlBzgINBe-rzQ_8_SByjqUAcfyxxQ.js?scope=header\u0026amp;delta=0\u0026amp;language=en\u0026amp;theme=massport\u0026amp;include=eJx1jtEOglAMQ39ouE8i05R5dZeR7Yp-vggPSiIvbXqaNFV3NfRNlHUR0n0-yU1ee1ipDCEVvBlVyZw8GgvCJ4k74ocZonUXCX8k7Ih3gSGQ12-v5mcx-syVUfulRMzSio_J_yDNBc_kVdfPb5tdVOQ\"\u003e\u003c/script\u003e\n\u003cscript src=\"/modules/contrib/google_tag/js/gtag.js?tnjok0\"\u003e\u003c/script\u003e\n\u003cscript src=\"/modules/contrib/google_tag/js/gtm.js?tnjok0\"\u003e\u003c/script\u003e\n\n  \u003c/head\u003e\n  \u003cbody class=\"path-node node--type-location-landing-page body\"\u003e\n        \u003ca href=\"#main-content\" class=\"visually-hidden focusable\"\u003e\n      Skip to main content\n    \u003c/a\u003e\n    \u003cnoscript\u003e\u003ciframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KBM2DG8\"\n                  height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"\u003e\u003c/iframe\u003e\u003c/noscript\u003e\n\u003cdiv data-massport-alert-carousel=\"true\"\u003e\u003cdiv class=\"alert-carousel__background\"\u003e\n\t\u003cdiv class=\"alert-carousel container\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Site alerts\" data-alert-carousel data-carousel-interval=\"5000\"\u003e\n\t\t\u003cdiv\n\t\t\tclass=\"alert-carousel__content\"\u003e\n\t\t\t\t\t\t\n\t\t\t\t\t\t\u003cdiv class=\"alert-carousel__items\"\u003e\n\t\t\t\t\t\t\t\t\t\u003cdiv class=\"alert-carousel__item alert-carousel__item--active\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"Alert 1 of 1\"  data-is-critical=\"false\"\u003e\n            \u003ca class=\"alert-carousel__text\" href=\"/alerts#alert-26\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e\n              \u003cstrong class=\"alert-carousel__title\"\u003eFAA-Required Safety Work Underway - Expect Flight Delays, Afternoons and Evenings\u003c/strong\u003e\n            \u003c/a\u003e\n\t\t\t\t\t\u003c/div\u003e\n\t\t\t\t\t\t\t\u003c/div\u003e\n\n\t\t\t\t\t\t\t\t\u003c/div\u003e\n\n\t\t\t\t\u003cdiv class=\"alert-carousel__divider\" aria-hidden=\"true\"\u003e\u003c/div\u003e\n\n\t\t\t\t\u003ca\n\t\t\thref=\"/alerts\" class=\"alert-carousel__see-all\"\u003e\n\t\t\t\t\t\t\u003cspan class=\"alert-carousel__see-all-text alert-carousel__see-all-text--desktop\"\u003eSee All Alerts\u003c/span\u003e\n\t\t\t\t\t\t\t\u003cspan class=\"alert-carousel__see-all-count alert-carousel__see-all-count--desktop\" aria-label=\"7 total alerts\"\u003e\n\t\t\t\t\t7\n\t\t\t\t\u003c/span\u003e\n\t\t\t\t\t\t\u003csvg class=\"alert-carousel__icon alert-carousel__see-all-chevron--desktop alert-carousel__icon--right\" aria-hidden=\"true\" width=\"8\" height=\"12\" viewbox=\"0 0 8 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n\t\t\t\t\u003cpath d=\"M7.41 10.59L2.83 6L7.41 1.41L6 0L0 6L6 12L7.41 10.59Z\" fill=\"currentColor\"/\u003e\n\t\t\t\u003c/svg\u003e\n\t\t\t\t\t\t\u003cspan class=\"alert-carousel__see-all-text alert-carousel__see-all-text--mobile\"\u003e\n\t\t\t\tSee all alerts\n\t\t\t\t\t\t\t\t\t(7)\n\t\t\t\t\t\t\t\u003c/span\u003e\n\t\t\u003c/a\u003e\n\n\t\t\t\t\u003cdiv class=\"alert-carousel__live-region visually-hidden\" role=\"status\" aria-live=\"off\" aria-atomic=\"true\" data-carousel-live\u003e\u003c/div\u003e\n\t\u003c/div\u003e\n\t\u003c/div\u003e\n\u003c/div\u003e\n\n      \u003cdiv class=\"dialog-off-canvas-main-canvas\" data-off-canvas-main-canvas\u003e\n    \u003cdiv class=\"layout-container\"\u003e\n  \u003cdiv id=\"critical-alerts\" cl
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+non-cmd
+recording...
+The-END
+end : cmdline
+**********************
+Windows PowerShell 기록 끝
+종료 시간: 20261102182017
+**********************

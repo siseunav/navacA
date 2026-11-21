@@ -1,0 +1,33 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261102180129
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+프로세스 ID: 11548
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-02_18-01-13.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/02/2026 18:01:29
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-02_18-01-13.OUT
+
+loop
+non-cmd
+recording...
+The-END
+end : cmdline
+**********************
+Windows PowerShell 기록 끝
+종료 시간: 20261102180222
+**********************

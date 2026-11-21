@@ -1,0 +1,1529 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261103060036
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: POWERSHELL.EXE
+프로세스 ID: 9792
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-03_06-00-34.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/03/2026 06:00:36
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-03_06-00-34.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\HEILY
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      8:53                VcXsrv
+-a----        10/23/2026     18:09           1786 isearch.ps1
+-a----         9/23/2026      9:09           4390 ire.ps1
+-a----         9/23/2026      9:32           4294 ire2.ps1
+-a----        10/29/2026      3:47          39628 ip.log
+-a----         9/23/2026      9:47           5910 ire3.ps1
+-a----        10/23/2026     18:17          12854 isearch2.ps1
+-a----        10/29/2026      4:03          11271 ire4.ps1
+-a----         11/3/2026      3:59          13075 iu.log
+-a----         11/2/2026      4:46           1921 ipe.ps1
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+Invalid IP address:
+now_Auto_line_command
+non-cmd
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 220.88.80.27
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Seongnam-si
+Postal    : 13332
+ISP       : Korea Telecom
+ORG       : Korea Telecom
+ASN       : 4766
+Latitude  : 37.4386064
+Longitude : 127.1377847
+Timezone  : Asia/Seoul
+Original IP : 220.88.80.27
+SHA-256     : 4d167f6027d94842238e03ad1b1b70ca5f20533edccc4ef704e07a9616b029c9
+Saved to    : K:\heily\iu.log
+Latitude  : 37.4386064
+Longitude : 127.1377847
+https://www.google.com/maps?q=37.4386064,127.1377847
+IP        : 220.88.80.27
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Yangju
+Postal    : 114
+Latitude  : 37.8119
+Longitude : 127.08
+Timezone  : Asia/Seoul
+IP          : 220.88.80.27
+Country     : KR
+Region      : Gyeonggi-do
+City        : Ansan-si
+Postal      : 15271
+Coordinates : 37.3236,126.8219
+Timezone    : Asia/Seoul
+ORG / ASN   : AS4766 Korea Telecom
+IP        : 220.88.80.27
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Seongnam-si
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 220.88.80.27
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Seongnam-si
+Postal    : 13606
+Latitude  : 37.35889
+Longitude : 127.11482
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 40.50.60.70
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+Reserved range
+PS>종료 오류(Invoke-RestMethod): "{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.0.0.1' is a reserved IP address (private, multicast, etc.)."}"
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.0.0.1' is a reserved IP address (private, multicast, etc.)."}.Exception.Message
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.0.0.1' is a reserved IP address (private, multicast, etc.)."}
+IP          : 0.0.0.1
+Country     :
+Region      :
+City        :
+Postal      :
+Coordinates :
+Timezone    :
+ORG / ASN   :
+IP        : 0.0.0.1
+Country   :
+Region    :
+City      :
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+Raw response:
+{
+    "ipAddress":  "0.0.0.1",
+    "countryCode":  "ZZ"
+}
+PS>종료 오류(Invoke-RestMethod): "원격 서버에서 (423) 오류를 반환했습니다."
+원격 서버에서 (423) 오류를 반환했습니다..Exception.Message
+Server response:
+{"message":"'0.0.0.1' is a bogon IP address."}
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+not sent.
+===== YOUTUBE SEARCH =====
+Search: 1
+URL: https://www.youtube.com/results?search_query=1
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+Reserved range
+PS>종료 오류(Invoke-RestMethod): "{"code":"IP_ADDRESS_RESERVED","error":"The IP address '192.168.219.31' is a reserved IP address (private, multicast, etc.)."}"
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '192.168.219.31' is a reserved IP address (private, multicast, etc.)."}.Exception.Message
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '192.168.219.31' is a reserved IP address (private, multicast, etc.)."}
+IP          : 192.168.219.31
+Country     :
+Region      :
+City        :
+Postal      :
+Coordinates :
+Timezone    :
+ORG / ASN   :
+IP        : 192.168.219.31
+Country   :
+Region    :
+City      :
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+Raw response:
+{
+    "ipAddress":  "192.168.219.31",
+    "countryCode":  "ZZ"
+}
+PS>종료 오류(Invoke-RestMethod): "원격 서버에서 (423) 오류를 반환했습니다."
+원격 서버에서 (423) 오류를 반환했습니다..Exception.Message
+Server response:
+{"message":"'192.168.219.31' is a bogon IP address."}
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 122.35.81.83
+===== YOUTUBE SEARCH =====
+Search: ./IRE4.PS1
+URL: https://www.youtube.com/results?search_query=.%2FIRE4.PS1
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 61.41.153.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG DACOM Corporation
+ORG       : LG DACOM Corporation
+ASN       : 3786
+Latitude  : 37.5661369
+Longitude : 126.9783785
+Timezone  : Asia/Seoul
+Original IP : 61.41.153.2
+SHA-256     : c6c4d11f6cbd212143b91e8b2de3795b37f22e96c5594aeadc85e40e098d8a23
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5661369
+Longitude : 126.9783785
+https://www.google.com/maps?q=37.5661369,126.9783785
+IP        : 61.41.153.2
+Country   : South Korea
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 61.41.153.2
+Country     : KR
+Region      : Seoul
+City        : Seoul
+Postal      : 03141
+Coordinates : 37.5660,126.9784
+Timezone    : Asia/Seoul
+ORG / ASN   : AS3786 LG DACOM Corporation
+IP        : 61.41.153.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul (Toegye-ro)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 61.41.153.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04620
+Latitude  : 37.55886
+Longitude : 126.99989
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 1.214.68.2
+===== YOUTUBE SEARCH =====
+Search: ./IRE4.PS1
+URL: https://www.youtube.com/results?search_query=.%2FIRE4.PS1
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG DACOM Corporation
+ORG       : LG DACOM Corporation
+ASN       : 3786
+Latitude  : 37.5660992
+Longitude : 126.9783728
+Timezone  : Asia/Seoul
+Original IP : 1.214.68.2
+SHA-256     : 1ad4b3549e732bf404ff95ccf547b5a71b7d2e8139acd56ceb667620be355453
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5660992
+Longitude : 126.9783728
+https://www.google.com/maps?q=37.5660992,126.9783728
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Gwangjin-gu
+Postal    : 050
+Latitude  : 37.5406
+Longitude : 127.0763
+Timezone  : Asia/Seoul
+IP          : 1.214.68.2
+Country     : KR
+Region      : Seoul
+City        : Seoul
+Postal      : 03141
+Coordinates : 37.5660,126.9784
+Timezone    : Asia/Seoul
+ORG / ASN   : AS3786 LG DACOM Corporation
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Yongsan-dong (Hangang-daero)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04389
+Latitude  : 37.52377
+Longitude : 126.96348
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 61.41.153.2
+===== YOUTUBE SEARCH =====
+Search: 61.41.153.2
+URL: https://www.youtube.com/results?search_query=61.41.153.2
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 220.40.50.60
+Country   : Japan
+Region    : Tokyo
+City      : Tokyo
+Postal    : 151-0053
+ISP       : BBTECH
+ORG       : Japan nation-wide Network of SOFTBANK Corp.
+ASN       : 0
+Latitude  : 35.6894733
+Longitude : 139.691711
+Timezone  : Asia/Tokyo
+Original IP : 220.40.50.60
+SHA-256     : ecf34f67863f2e7cbe39512449064e14c2593184bd78d6d6e84b928bfbaeef48
+Saved to    : K:\heily\iu.log
+Latitude  : 35.6894733
+Longitude : 139.691711
+https://www.google.com/maps?q=35.6894733,139.691711
+IP        : 220.40.50.60
+Country   : Japan
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 220.40.50.60
+Country     : JP
+Region      : Tokyo
+City        : Tokyo
+Postal      : 101-8656
+Coordinates : 35.6895,139.6917
+Timezone    : Asia/Tokyo
+ORG / ASN   :
+IP        : 220.40.50.60
+Country   : Japan
+Region    : Tokyo
+City      : Minato
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 220.40.50.60
+Country   : Japan
+Region    : Tokyo
+City      : Minato City
+Postal    : 107-0052
+Latitude  : 35.67155
+Longitude : 139.73901
+Timezone  : Asia/Tokyo
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 66.54.70.87
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 66.54.70.87
+Country   : United States
+Region    : Illinois
+City      : Chicago
+Postal    : 60666
+ISP       : HERE North America LLC
+ORG       : HERE North America LLC
+ASN       : 14803
+Latitude  : 41.8500307
+Longitude : -87.6500498
+Timezone  : America/Chicago
+Original IP : 66.54.70.87
+SHA-256     : f9ee7a04f6e82ab021001abdcea2897d8fc767d015d6e28dc0e6b9d16c3f549b
+Saved to    : K:\heily\iu.log
+Latitude  : 41.8500307
+Longitude : -87.6500498
+https://www.google.com/maps?q=41.8500307,-87.6500498
+IP        : 66.54.70.87
+Country   : United States
+Region    : Georgia
+City      : Atlanta
+Postal    : 30301
+Latitude  : 33.7485
+Longitude : -84.3871
+Timezone  : America/New_York
+IP          : 66.54.70.87
+Country     : US
+Region      : Georgia
+City        : Atlanta
+Postal      : 30303
+Coordinates : 33.7490,-84.3880
+Timezone    : America/New_York
+ORG / ASN   : AS14803 HERE North America LLC
+IP        : 66.54.70.87
+Country   : United States
+Region    : Illinois
+City      : Chicago (West Loop)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 66.54.70.87
+Country   : United States
+Region    : Illinois
+City      : Chicago
+Postal    : 60606-1506
+Latitude  : 41.88432
+Longitude : -87.63877
+Timezone  : America/Chicago
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 41.70.80.98
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Southern Region
+City      : Zomba
+Postal    :
+ISP       : Malawi Research and Education Network - MAREN
+ORG       : Malawi University of Science and Technology MUST
+ASN       : 37215
+Latitude  : -15.3859612
+Longitude : 35.3188166
+Timezone  : Africa/Blantyre
+Original IP : 41.70.80.98
+SHA-256     : 1215b093ea438e108eb2cfb17fa12e2c8f028c93b5ca07d3dc40ffdc1f8ffd93
+Saved to    : K:\heily\iu.log
+Latitude  : -15.3859612
+Longitude : 35.3188166
+https://www.google.com/maps?q=-15.3859612,35.3188166
+IP        : 41.70.80.98
+Country   : Malawi
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 41.70.80.98
+Country     : MW
+Region      : Southern Region
+City        : Blantyre
+Postal      : 311106
+Coordinates : -15.7850,35.0085
+Timezone    : Africa/Blantyre
+ORG / ASN   : AS37215 Malawi Research and Education Network - MAREN
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Southern Region
+City      : Zomba
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Zomba
+City      : Zomba
+Postal    : 305218
+Latitude  : -15.39296
+Longitude : 35.31292
+Timezone  : Africa/Blantyre
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 99.87.89.40
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Southern Region
+City      : Zomba
+Postal    :
+ISP       : Malawi Research and Education Network - MAREN
+ORG       : Malawi University of Science and Technology MUST
+ASN       : 37215
+Latitude  : -15.3859612
+Longitude : 35.3188166
+Timezone  : Africa/Blantyre
+Original IP : 41.70.80.98
+SHA-256     : 1215b093ea438e108eb2cfb17fa12e2c8f028c93b5ca07d3dc40ffdc1f8ffd93
+Saved to    : K:\heily\iu.log
+Latitude  : -15.3859612
+Longitude : 35.3188166
+https://www.google.com/maps?q=-15.3859612,35.3188166
+IP        : 41.70.80.98
+Country   : Malawi
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 41.70.80.98
+Country     : MW
+Region      : Southern Region
+City        : Blantyre
+Postal      : 311106
+Coordinates : -15.7850,35.0085
+Timezone    : Africa/Blantyre
+ORG / ASN   : AS37215 Malawi Research and Education Network - MAREN
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Southern Region
+City      : Zomba
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 41.70.80.98
+Country   : Malawi
+Region    : Zomba
+City      : Zomba
+Postal    : 305218
+Latitude  : -15.39296
+Longitude : 35.31292
+Timezone  : Africa/Blantyre
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 99.87.89.40
+Country   : United States
+Region    : Washington
+City      : Seattle
+Postal    : 98190
+ISP       : Amazon.com, Inc.
+ORG       : Amazon Data Services India
+ASN       : 16509
+Latitude  : 47.6062098
+Longitude : -122.3320687
+Timezone  : America/Los_Angeles
+Original IP : 99.87.89.40
+SHA-256     : 00358d32919c61bdd4381d1ac79ab5c7c146a5108bcb7babd120ca5177f50596
+Saved to    : K:\heily\iu.log
+Latitude  : 47.6062098
+Longitude : -122.3320687
+https://www.google.com/maps?q=47.6062098,-122.3320687
+IP        : 99.87.89.40
+Country   : United States
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 99.87.89.40
+Country     : US
+Region      : Washington
+City        : Seattle
+Postal      : 98108
+Coordinates : 47.5413,-122.3129
+Timezone    : America/Los_Angeles
+ORG / ASN   : AS16509 Amazon.com, Inc.
+IP        : 99.87.89.40
+Country   : United States
+Region    : Washington
+City      : Seattle
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 99.87.89.40
+Country   : United States
+Region    : Washington
+City      : Seattle
+Postal    : 98108
+Latitude  : 47.55379
+Longitude : -122.30346
+Timezone  : America/Los_Angeles
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 41.42.44.54
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 222.42.51.60
+Country   : China
+Region    : Beijing
+City      : Beijing
+Postal    : 102600
+ISP       : CMNET
+ORG       : China Mobile Communications Group Co., Ltd.
+ASN       : 0
+Latitude  : 39.9074752
+Longitude : 116.3972298
+Timezone  : Asia/Shanghai
+Original IP : 222.42.51.60
+SHA-256     : 6999c2ca1424ef762d7d7dfe80a2b05e802f16196762a20f1a58bdb3adbad875
+Saved to    : K:\heily\iu.log
+Latitude  : 39.9074752
+Longitude : 116.3972298
+https://www.google.com/maps?q=39.9074752,116.3972298
+IP        : 222.42.51.60
+Country   : China
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 222.42.51.60
+Country     : CN
+Region      : Shanghai
+City        : Shanghai
+Postal      : 200000
+Coordinates : 31.2222,121.4581
+Timezone    : Asia/Shanghai
+ORG / ASN   :
+IP        : 222.42.51.60
+Country   : China
+Region    : Beijing
+City      : Beijing
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 222.42.51.60
+Country   : China
+Region    : Hubei
+City      : Jingmen
+Postal    : 448001
+Latitude  : 31.03542
+Longitude : 112.20425
+Timezone  : Asia/Shanghai
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 1.214.68.2
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG DACOM Corporation
+ORG       : LG DACOM Corporation
+ASN       : 3786
+Latitude  : 37.5660992
+Longitude : 126.9783728
+Timezone  : Asia/Seoul
+Original IP : 1.214.68.2
+SHA-256     : 1ad4b3549e732bf404ff95ccf547b5a71b7d2e8139acd56ceb667620be355453
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5660992
+Longitude : 126.9783728
+https://www.google.com/maps?q=37.5660992,126.9783728
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Gwangjin-gu
+Postal    : 050
+Latitude  : 37.5406
+Longitude : 127.0763
+Timezone  : Asia/Seoul
+IP          : 1.214.68.2
+Country     : KR
+Region      : Seoul
+City        : Seoul
+Postal      : 03141
+Coordinates : 37.5660,126.9784
+Timezone    : Asia/Seoul
+ORG / ASN   : AS3786 LG DACOM Corporation
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Yongsan-dong (Hangang-daero)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 1.214.68.2
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04389
+Latitude  : 37.52377
+Longitude : 126.96348
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 192.168.123.150
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 192.162.4.5
+Country   : Denmark
+Region    : Region Hovedstaden
+City      : Copenhagen
+Postal    : 1093
+ISP       : IST ApS
+ORG       : IST INTERNATIONAL SOFTWARE TECHNOLOGY AS
+ASN       : 35678
+Latitude  : 55.675941
+Longitude : 12.5655349
+Timezone  : Europe/Copenhagen
+Original IP : 192.162.4.5
+SHA-256     : dfc4711aa3c1fdd44f76ffb1c96d6b73f90451cba1aeeaebbbbd9e060c42582f
+Saved to    : K:\heily\iu.log
+Latitude  : 55.675941
+Longitude : 12.5655349
+https://www.google.com/maps?q=55.675941,12.5655349
+IP        : 192.162.4.5
+Country   : Norway
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 192.162.4.5
+Country     : DK
+Region      : Capital Region
+City        : Copenhagen
+Postal      : 1072
+Coordinates : 55.6759,12.5655
+Timezone    : Europe/Copenhagen
+ORG / ASN   : AS35678 IST ApS
+IP        : 192.162.4.5
+Country   : Norway
+Region    : Oslo
+City      : Oslo
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 192.162.4.5
+Country   : Denmark
+Region    : Capital
+City      : Copenhagen
+Postal    : 1620
+Latitude  : 55.67567
+Longitude : 12.56756
+Timezone  : Europe/Copenhagen
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 122.35.81.83
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 서버에 연결할 수 없습니다."
+원격 서버에 연결할 수 없습니다..Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 190.162.7.3
+Country   : Chile
+Region    : Region Metropolitana
+City      : Santiago
+Postal    : 8320000
+ISP       : VTR BANDA ANCHA S.A.
+ORG       : VTR BANDA ANCHA S.A.
+ASN       : 22047
+Latitude  : -33.4569419
+Longitude : -70.6482666
+Timezone  : America/Santiago
+Original IP : 190.162.7.3
+SHA-256     : e3eb8777810b91604779aa619f7a191dfd662571efbcafd2166f52132a505189
+Saved to    : K:\heily\iu.log
+Latitude  : -33.4569419
+Longitude : -70.6482666
+https://www.google.com/maps?q=-33.4569419,-70.6482666
+IP        : 190.162.7.3
+Country   : Chile
+Region    : Santiago Metropolitan
+City      : Santiago
+Postal    :
+Latitude  : -33.4521
+Longitude : -70.6536
+Timezone  : America/Santiago
+IP          : 190.162.7.3
+Country     : CL
+Region      : Santiago Metropolitan
+City        : Santiago
+Postal      : 8320000
+Coordinates : -33.4569,-70.6483
+Timezone    : America/Santiago
+ORG / ASN   : AS22047 VTR BANDA ANCHA S.A.
+IP        : 190.162.7.3
+Country   : Chile
+Region    : Santiago Metropolitan
+City      : Peñalolén
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 190.162.7.3
+Country   : Chile
+Region    : Santiago Metropolitan Region
+City      : Santiago
+Postal    : 8350708
+Latitude  : -33.44889
+Longitude : -70.66927
+Timezone  : America/Santiago
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 1.1.1.0
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+Invalid IP address: 74.876.878.8
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 8.42.37.83
+Country   : United States
+Region    : New York
+City      : New York City
+Postal    : 10203
+ISP       : Level 3 Parent, LLC
+ORG       : Level 3 Parent, LLC
+ASN       : 3356
+Latitude  : 40.7142743
+Longitude : -74.0059709
+Timezone  : America/New_York
+Original IP : 8.42.37.83
+SHA-256     : 5e055dff2f44a3f7827e6cadb9333015279d9b556c1dad8f78bdee856a7544ee
+Saved to    : K:\heily\iu.log
+Latitude  : 40.7142743
+Longitude : -74.0059709
+https://www.google.com/maps?q=40.7142743,-74.0059709
+IP        : 8.42.37.83
+Country   : United States
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 8.42.37.83
+Country     : US
+Region      : New York
+City        : New York City
+Postal      : 11101
+Coordinates : 40.7446,-73.9345
+Timezone    : America/New_York
+ORG / ASN   : AS3356 Level 3 Parent, LLC
+IP        : 8.42.37.83
+Country   : United States
+Region    : New York
+City      : Queens
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 8.42.37.83
+Country   : United States
+Region    : Kansas
+City      : Ninnescah
+Postal    :
+Latitude  : 37.75140
+Longitude : -97.82311
+Timezone  : America/Chicago
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 74.876.878.8
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 192.162.4.5
+Country   : Denmark
+Region    : Region Hovedstaden
+City      : Copenhagen
+Postal    : 1093
+ISP       : IST ApS
+ORG       : IST INTERNATIONAL SOFTWARE TECHNOLOGY AS
+ASN       : 35678
+Latitude  : 55.675941
+Longitude : 12.5655349
+Timezone  : Europe/Copenhagen
+Original IP : 192.162.4.5
+SHA-256     : dfc4711aa3c1fdd44f76ffb1c96d6b73f90451cba1aeeaebbbbd9e060c42582f
+Saved to    : K:\heily\iu.log
+Latitude  : 55.675941
+Longitude : 12.5655349
+https://www.google.com/maps?q=55.675941,12.5655349
+IP        : 192.162.4.5
+Country   : Norway
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 192.162.4.5
+Country     : DK
+Region      : Capital Region
+City        : Copenhagen
+Postal      : 1072
+Coordinates : 55.6759,12.5655
+Timezone    : Europe/Copenhagen
+ORG / ASN   : AS35678 IST ApS
+IP        : 192.162.4.5
+Country   : Norway
+Region    : Oslo
+City      : Oslo
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 192.162.4.5
+Country   : Denmark
+Region    : Capital
+City      : Copenhagen
+Postal    : 1620
+Latitude  : 55.67567
+Longitude : 12.56756
+Timezone  : Europe/Copenhagen
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+not sent.
+===== YOUTUBE SEARCH =====
+Search: ./IRE4.PS1
+URL: https://www.youtube.com/results?search_query=.%2FIRE4.PS1
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 3.85.84.58
+Country   : United States
+Region    : District of Columbia
+City      : Washington
+Postal    : 20511
+ISP       : Amazon.com, Inc.
+ORG       : Amazon Data Services Northern Virginia
+ASN       : 14618
+Latitude  : 38.8951121
+Longitude : -77.0363706
+Timezone  : America/New_York
+Original IP : 3.85.84.58
+SHA-256     : 28e5c2cf8e41ac0331d42f02dd9f37d199704bc1acd5a68ac8fb33563f824a64
+Saved to    : K:\heily\iu.log
+Latitude  : 38.8951121
+Longitude : -77.0363706
+https://www.google.com/maps?q=38.8951121,-77.0363706
+IP        : 3.85.84.58
+Country   : United States
+Region    : Virginia
+City      : Ashburn
+Postal    : 20149
+Latitude  : 39.0469
+Longitude : -77.4903
+Timezone  : America/New_York
+IP          : 3.85.84.58
+Country     : US
+Region      : Virginia
+City        : Ashburn
+Postal      : 20147
+Coordinates : 39.0437,-77.4875
+Timezone    : America/New_York
+ORG / ASN   : AS14618 Amazon.com, Inc.
+IP        : 3.85.84.58
+Country   : United States
+Region    : Virginia
+City      : Ashburn
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 3.85.84.58
+Country   : United States
+Region    : Virginia
+City      : Ashburn
+Postal    : 20147
+Latitude  : 39.05232
+Longitude : -77.48270
+Timezone  : America/New_York
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 9.9.9.9
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+===== YOUTUBE SEARCH =====
+Search: ./IRE4.PS1
+URL: https://www.youtube.com/results?search_query=.%2FIRE4.PS1
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 122.35.81.83
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG POWERCOMM
+ORG       : LG POWERCOMM
+ASN       : 17858
+Latitude  : 37.5661369
+Longitude : 126.9783785
+Timezone  : Asia/Seoul
+Original IP : 122.35.81.83
+SHA-256     : dd8fc33d108641862ef132a54377d1497887da39f43a97207c9a8ed6ffa70ac6
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5661369
+Longitude : 126.9783785
+https://www.google.com/maps?q=37.5661369,126.9783785
+IP        : 122.35.81.83
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+Latitude  : 37.5658
+Longitude : 126.978
+Timezone  : Asia/Seoul
+IP          : 122.35.81.83
+Country     : KR
+Region      : Incheon
+City        : Incheon
+Postal      : 21505
+Coordinates : 37.4565,126.7052
+Timezone    : Asia/Seoul
+ORG / ASN   : AS17858 LG POWERCOMM
+IP        : 122.35.81.83
+Country   : South Korea
+Region    : Seoul
+City      : Yongsan-dong (Hangang-daero)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 122.35.81.83
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+Latitude  : 37.56521
+Longitude : 126.97735
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 10.11.44.82
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 31.85.84.58
+Country   : United States
+Region    : District of Columbia
+City      : Washington
+Postal    : 20511
+ISP       : Microsoft Corporation
+ORG       : Microsoft Limited
+ASN       : 8075
+Latitude  : 38.8951121
+Longitude : -77.0363706
+Timezone  : America/New_York
+Original IP : 31.85.84.58
+SHA-256     : fa663094a47a19156cd5de726f8b606ead9e235f308c752ba827417d026231e1
+Saved to    : K:\heily\iu.log
+Latitude  : 38.8951121
+Longitude : -77.0363706
+https://www.google.com/maps?q=38.8951121,-77.0363706
+IP        : 31.85.84.58
+Country   : United Kingdom
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 31.85.84.58
+Country     : US
+Region      : Washington
+City        : Redmond
+Postal      : 98052
+Coordinates : 47.6740,-122.1215
+Timezone    : America/Los_Angeles
+ORG / ASN   : AS8075 Microsoft Corporation
+IP        : 31.85.84.58
+Country   : United Kingdom
+Region    : England
+City      : Hatfield
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 31.85.84.58
+Country   : United Kingdom
+Region    : England
+City      : London
+Postal    : EC4V 4AJ
+Latitude  : 51.50967
+Longitude : -0.09925
+Timezone  : Europe/London
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 100.50.40.30
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+Reserved range
+PS>종료 오류(Invoke-RestMethod): "{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.6.2.5' is a reserved IP address (private, multicast, etc.)."}"
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.6.2.5' is a reserved IP address (private, multicast, etc.)."}.Exception.Message
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.6.2.5' is a reserved IP address (private, multicast, etc.)."}
+IP          : 0.6.2.5
+Country     :
+Region      :
+City        :
+Postal      :
+Coordinates :
+Timezone    :
+ORG / ASN   :
+IP        : 0.6.2.5
+Country   :
+Region    :
+City      :
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+Raw response:
+{
+    "ipAddress":  "0.6.2.5",
+    "countryCode":  "ZZ"
+}
+PS>종료 오류(Invoke-RestMethod): "원격 서버에서 (423) 오류를 반환했습니다."
+원격 서버에서 (423) 오류를 반환했습니다..Exception.Message
+Server response:
+{"message":"'0.6.2.5' is a bogon IP address."}
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 0.0.1.9
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+Reserved range
+PS>종료 오류(Invoke-RestMethod): "{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.9.2.5' is a reserved IP address (private, multicast, etc.)."}"
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.9.2.5' is a reserved IP address (private, multicast, etc.)."}.Exception.Message
+{"code":"IP_ADDRESS_RESERVED","error":"The IP address '0.9.2.5' is a reserved IP address (private, multicast, etc.)."}
+IP          : 0.9.2.5
+Country     :
+Region      :
+City        :
+Postal      :
+Coordinates :
+Timezone    :
+ORG / ASN   :
+IP        : 0.9.2.5
+Country   :
+Region    :
+City      :
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+Raw response:
+{
+    "ipAddress":  "0.9.2.5",
+    "countryCode":  "ZZ"
+}
+PS>종료 오류(Invoke-RestMethod): "원격 서버에서 (423) 오류를 반환했습니다."
+원격 서버에서 (423) 오류를 반환했습니다..Exception.Message
+Server response:
+{"message":"'0.9.2.5' is a bogon IP address."}
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 100.4.7.6
+Country   : United States
+Region    : Virginia
+City      : Norfolk
+Postal    : 23514
+ISP       : Verizon Business
+ORG       : Verizon Business
+ASN       : 701
+Latitude  : 36.846812
+Longitude : -76.2852234
+Timezone  : America/New_York
+Original IP : 100.4.7.6
+SHA-256     : 2ad50821f5f4d48d268451bca2855d3ab62ae702322d53eec966ba7cc70ac6d4
+Saved to    : K:\heily\iu.log
+Latitude  : 36.846812
+Longitude : -76.2852234
+https://www.google.com/maps?q=36.846812,-76.2852234
+IP        : 100.4.7.6
+Country   : United States
+Region    : Virginia
+City      : Hampton
+Postal    : 23669
+Latitude  : 37.0453
+Longitude : -76.3404
+Timezone  : America/New_York
+IP          : 100.4.7.6
+Country     : US
+Region      : Virginia
+City        : Norfolk
+Postal      : 23510
+Coordinates : 36.8468,-76.2852
+Timezone    : America/New_York
+ORG / ASN   : AS701 Verizon Business
+IP        : 100.4.7.6
+Country   : United States
+Region    : Virginia
+City      : Ashburn
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 100.4.7.6
+Country   : United States
+Region    : Virginia
+City      : Norfolk
+Postal    : 23510
+Latitude  : 36.85077
+Longitude : -76.28587
+Timezone  : America/New_York
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 51.50.96.7
+PS>종료 오류(): "파이프라인이 중지되었습니다."
+>> 종료 오류(): "파이프라인이 중지되었습니다."
+>> 종료 오류(): "파이프라인이 중지되었습니다."
+end : cmdline
+**********************
+Windows PowerShell 기록 끝
+종료 시간: 20261104012357
+**********************
