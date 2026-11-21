@@ -1,0 +1,89 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261118143618
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+프로세스 ID: 7828
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-18_14-36-13.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/18/2026 14:36:18
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-18_14-36-13.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\HEILY
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      8:53                VcXsrv
+-a----        10/23/2026     18:09           1786 isearch.ps1
+-a----         9/23/2026      9:09           4390 ire.ps1
+-a----         9/23/2026      9:32           4294 ire2.ps1
+-a----        10/29/2026      3:47          39628 ip.log
+-a----         9/23/2026      9:47           5910 ire3.ps1
+-a----        10/23/2026     18:17          12854 isearch2.ps1
+-a----        10/29/2026      4:03          11271 ire4.ps1
+-a----        11/18/2026     11:10          43003 iu.log
+-a----         11/2/2026      4:46           1921 ipe.ps1
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'ipe.PS1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'ipe.PS1' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+================================
+ RANDOM IP GENERATOR
+================================
+

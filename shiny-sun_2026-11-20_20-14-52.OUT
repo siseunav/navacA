@@ -1,0 +1,70 @@
+**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261120201455
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: powershell.EXE
+프로세스 ID: 3428
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_20-14-52.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/20/2026 20:14:55
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_20-14-52.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipwho.is'"
+원격 이름을 확인할 수 없습니다.: 'ipwho.is'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'geolite.info'"
+원격 이름을 확인할 수 없습니다.: 'geolite.info'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'ipinfo.io'"
+원격 이름을 확인할 수 없습니다.: 'ipinfo.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'"
+원격 이름을 확인할 수 없습니다.: 'api.db-ip.com'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'"
+원격 이름을 확인할 수 없습니다.: 'api.ipgeolocation.io'.Exception.Message
+PS>종료 오류(Invoke-RestMethod): "원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'"
+원격 이름을 확인할 수 없습니다.: 'api4.ipify.org'.Exception.Message
+not sent.
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+Invalid IP address: 1111111111111111111111111111111111111111111111111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+end : cmdline
+**********************
+Windows PowerShell 기록 끝
+종료 시간: 20261121160841
+**********************

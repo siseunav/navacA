@@ -1,0 +1,220 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261118145506
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: C:\Windows\System32\WindowsPowerShell\v1.0\POWERSHELL.exe
+프로세스 ID: 9300
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-18_14-55-01.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/18/2026 14:55:06
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-18_14-55-01.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\wsl
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        10/23/2026      7:11                shiny
+-a----         11/8/2026      8:10            242 t-t-sea.log
+-a----         11/2/2026      7:56           6945 sunshiny0.ps1
+-a----         11/2/2026      8:00           1671 TTbl0ck.ps1
+-a----         11/2/2026     13:34           6563 sunOOshiny.ps1
+-a----        11/18/2026     14:25            962 TTsea.log
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'CD.' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'CD.' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      5:57                kfc
+d-----          8/4/2026      5:57                beuta
+d-----          8/4/2026      5:57                heily
+d-----        10/23/2026      7:11                wsl
+d-----        10/23/2026      7:22                wsl-A
+d-----        10/23/2026      7:55                IU0728
+d-----         11/2/2026     13:17                codie
+d-----         11/2/2026     13:34                cody
+-a----         8/25/2026     10:21           1513 Enter-Macro.ps1
+-a----         9/11/2026     13:16           7293 Key-Macro.ps1
+-a----          5/8/2026     13:59       22614016 Network_Driver_F5CPH_WN32_2.43.2016.802_A05.EXE
+-a----         7/27/2026      1:48      209253966 WSL.zip
+-a----         7/28/2026      6:31      437785782 IU0728.zip
+-a----        10/23/2026      5:37     6584118784 log20261023.tar
+-a----         7/27/2026      2:21      325271451 nav.zip
+-a----         8/25/2026     20:03     2755109914 t-t-sea.log
+-a----        10/23/2026      8:00           1355 DebianBackup(wsl.localhost) - 바로 가기.lnk
+-a----         11/7/2026     16:28          92181 K.7z
+-a----         11/8/2026     12:43      260391088 확인되지 않음 256655.crdownload
+-a----         11/8/2026     12:24        2012246 abstract_pastel_vector.svg
+-a----         11/8/2026     12:12        1949069 svgCda118.svg
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'./Cda.html' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'./Cda.html' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\beuta
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         11/8/2026     12:01                i
+d-----         11/8/2026     14:07                m
+d-----         11/9/2026      9:06                COT
+-a----        11/17/2026      1:26          13958 beuta-BP.html
+-a----         11/9/2026     14:53          15328 Cda.v1.html
+-a----        11/10/2026     22:10            800 lodb.xml
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      5:57                kfc
+d-----          8/4/2026      5:57                beuta
+d-----          8/4/2026      5:57                heily
+d-----        10/23/2026      7:11                wsl
+d-----        10/23/2026      7:22                wsl-A
+d-----        10/23/2026      7:55                IU0728
+d-----         11/2/2026     13:17                codie
+d-----         11/2/2026     13:34                cody
+-a----         8/25/2026     10:21           1513 Enter-Macro.ps1
+-a----         9/11/2026     13:16           7293 Key-Macro.ps1
+-a----          5/8/2026     13:59       22614016 Network_Driver_F5CPH_WN32_2.43.2016.802_A05.EXE
+-a----         7/27/2026      1:48      209253966 WSL.zip
+-a----         7/28/2026      6:31      437785782 IU0728.zip
+-a----        10/23/2026      5:37     6584118784 log20261023.tar
+-a----         7/27/2026      2:21      325271451 nav.zip
+-a----         8/25/2026     20:03     2755109914 t-t-sea.log
+-a----        10/23/2026      8:00           1355 DebianBackup(wsl.localhost) - 바로 가기.lnk
+-a----         11/7/2026     16:28          92181 K.7z
+-a----         11/8/2026     12:43      260391088 확인되지 않음 256655.crdownload
+-a----         11/8/2026     12:24        2012246 abstract_pastel_vector.svg
+-a----         11/8/2026     12:12        1949069 svgCda118.svg
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\kfc
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        10/25/2026      2:45          32897 amdgpu-install-31.60.316000-1.el9.noarch.rpm
+-a----        10/31/2026     21:55        1354811 ANA.XLSM
+-a----         11/1/2026      5:34           2423 PARIUE.TXT
+-a----         11/1/2026     16:04        1331200 IUE0.xls-backup
+-a----         11/2/2026      3:20          40043 SE3.xlsx
+-a----         11/4/2026      4:41        2418176 K.XLX.xls
+-a----         11/6/2026      7:14        1255424 IUE0 (2).XLS
+-a----        11/10/2026     17:52         967168 sadasd
+-a----        11/10/2026     17:54        1595904 IUE0.XLS.xls
+-a----        11/17/2026     23:21         699904 IU-V1.xlsx
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+PS>종료 오류(Invoke-Expression): "'IU-V1.XLSX' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오."
+
+run-err-cmdline
+'IU-V1.XLSX' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing

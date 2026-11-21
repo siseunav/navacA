@@ -1,0 +1,263 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261120001033
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+프로세스 ID: 10560
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_00-10-30.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/20/2026 00:10:33
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_00-10-30.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      5:57                kfc
+d-----          8/4/2026      5:57                beuta
+d-----          8/4/2026      5:57                heily
+d-----        10/23/2026      7:11                wsl
+d-----        10/23/2026      7:22                wsl-A
+d-----        10/23/2026      7:55                IU0728
+d-----         11/2/2026     13:17                codie
+d-----         11/2/2026     13:34                cody
+-a----         8/25/2026     10:21           1513 Enter-Macro.ps1
+-a----         9/11/2026     13:16           7293 Key-Macro.ps1
+-a----          5/8/2026     13:59       22614016 Network_Driver_F5CPH_WN32_2.43.2016.802_A05.EXE
+-a----         7/27/2026      1:48      209253966 WSL.zip
+-a----         7/28/2026      6:31      437785782 IU0728.zip
+-a----        10/23/2026      5:37     6584118784 log20261023.tar
+-a----         7/27/2026      2:21      325271451 nav.zip
+-a----         8/25/2026     20:03     2755109914 t-t-sea.log
+-a----        10/23/2026      8:00           1355 DebianBackup(wsl.localhost) - 바로 가기.lnk
+-a----         11/7/2026     16:28          92181 K.7z
+-a----         11/8/2026     12:43      260391088 확인되지 않음 256655.crdownload
+-a----         11/8/2026     12:24        2012246 abstract_pastel_vector.svg
+-a----         11/8/2026     12:12        1949069 svgCda118.svg
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 188.83.77.10
+Country   : Portugal
+Region    : Distrito do Porto
+City      : Porto
+Postal    : 4369-008
+ISP       : MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.
+ORG       : MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.
+ASN       : 3243
+Latitude  : 41.1485476
+Longitude : -8.6109734
+Timezone  : Europe/Lisbon
+Original IP : 188.83.77.10
+SHA-256     : 289f6e9b651f2c925709faf5383067bc56e6ca4a0e0b564157157727186cfe4d
+Saved to    : K:\heily\iu.log
+Latitude  : 41.1485476
+Longitude : -8.6109734
+https://www.google.com/maps?q=41.1485476,-8.6109734
+IP        : 188.83.77.10
+Country   : Portugal
+Region    : Porto
+City      : Vila Nova de Gaia
+Postal    : 4400-001
+Latitude  : 41.1384
+Longitude : -8.6168
+Timezone  : Europe/Lisbon
+IP          : 188.83.77.10
+Country     : PT
+Region      : Porto
+City        : Vila Nova de Gaia
+Postal      : 4400-000
+Coordinates : 41.1240,-8.6124
+Timezone    : Europe/Lisbon
+ORG / ASN   : AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.
+IP        : 188.83.77.10
+Country   : Portugal
+Region    : Porto
+City      : Crestuma
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 188.83.77.10
+Country   : Portugal
+Region    : Lisboa
+City      : Lisboa
+Postal    : 1050-119
+Latitude  : 38.73095
+Longitude : -9.14590
+Timezone  : Europe/Lisbon
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 1.0.5.0
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 122.40.44.55
+Country   : South Korea
+Region    : Seoul
+City      : Seoul
+Postal    : 04524
+ISP       : LG POWERCOMM
+ORG       : LG POWERCOMM
+ASN       : 17858
+Latitude  : 37.5661369
+Longitude : 126.9783785
+Timezone  : Asia/Seoul
+Original IP : 122.40.44.55
+SHA-256     : 446bbf5e12049304855f16adfdf7add3539fec16072e8c377224dfae72277613
+Saved to    : K:\heily\iu.log
+Latitude  : 37.5661369
+Longitude : 126.9783785
+https://www.google.com/maps?q=37.5661369,126.9783785
+IP        : 122.40.44.55
+Country   : South Korea
+Region    : Gyeonggi-do
+City      : Gwangmyeong
+Postal    : 14235
+Latitude  : 37.4796
+Longitude : 126.8746
+Timezone  : Asia/Seoul
+IP          : 122.40.44.55
+Country     : KR
+Region      : Gyeongsangbuk-do
+City        : Pohang
+Postal      : 37707
+Coordinates : 36.0292,129.3648
+Timezone    : Asia/Seoul
+ORG / ASN   : AS17858 LG POWERCOMM
+IP        : 122.40.44.55
+Country   : South Korea
+Region    : Seoul
+City      : Yongsan-dong (Hangang-daero)
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 122.40.44.55
+Country   : South Korea
+Region    : Gyeongsangbuk-do
+City      : Pohang
+Postal    : 37914
+Latitude  : 35.96284
+Longitude : 129.40299
+Timezone  : Asia/Seoul
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 3.78.62.0
+===== YOUTUBE SEARCH =====
+Search: 37914
+URL: https://www.youtube.com/results?search_query=37914
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 122.22.57.10
+Country   : Japan
+Region    : Tokyo
+City      : Tokyo
+Postal    : 151-0053
+ISP       : NTT DOCOMO BUSINESS,Inc.
+ORG       : NTT DOCOMO BUSINESS,Inc.
+ASN       : 4713
+Latitude  : 35.6895457
+Longitude : 139.6917146
+Timezone  : Asia/Tokyo
+Original IP : 122.22.57.10
+SHA-256     : ed86dc7cd0cca2fefeb6e5cbb31b2ee9653f603362bc2dbd04b91f4ac5108bbc
+Saved to    : K:\heily\iu.log
+Latitude  : 35.6895457
+Longitude : 139.6917146
+https://www.google.com/maps?q=35.6895457,139.6917146
+IP        : 122.22.57.10
+Country   : Japan
+Region    : Okinawa
+City      :
+Postal    :
+Latitude  : 26.2142
+Longitude : 127.677
+Timezone  : Asia/Tokyo
+IP          : 122.22.57.10
+Country     : JP
+Region      : Aichi
+City        : Nagoya
+Postal      : 460-0002
+Coordinates : 35.1815,136.9064
+Timezone    : Asia/Tokyo
+ORG / ASN   : AS4713 NTT DOCOMO BUSINESS,Inc.
+IP        : 122.22.57.10
+Country   : Japan
+Region    : Tokyo
+City      : Chiyoda City
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 122.22.57.10
+Country   : Japan
+Region    : Tokyo
+City      : Chiyoda City
+Postal    : 101-0047
+Latitude  : 35.69156
+Longitude : 139.76754
+Timezone  : Asia/Tokyo
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+
+ 122.35.81.83
+===== YOUTUBE SEARCH =====
+Search: 모던 시티팝
+URL: https://www.youtube.com/results?search_query=%EB%AA%A8%EB%8D%98%20%EC%8B%9C%ED%8B%B0%ED%8C%9D
+COMPLETE,,.
+now_Auto_line_command

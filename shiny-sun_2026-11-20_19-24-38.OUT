@@ -1,0 +1,179 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20261120192441
+사용자 이름: LINUX-U54112123\SEU
+RunAs 사용자: LINUX-U54112123\SEU
+구성 이름: 
+Machine: LINUX-U54112123 (Microsoft Windows NT 10.0.19045.0)
+호스트 응용 프로그램: POWERSHELL.EXE
+프로세스 ID: 12572
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_19-24-38.OUT입니다.
+...ing
+ Power_Shell-Transcript-Started
+ Time : 11/20/2026 19:24:41
+ TS   : K:\cody\psALLIne.OUT\shiny-sun_2026-11-20_19-24-38.OUT
+
+loop
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+    디렉터리: K:\heily
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          8/4/2026      8:53                VcXsrv
+-a----        10/23/2026     18:09           1786 isearch.ps1
+-a----         9/23/2026      9:09           4390 ire.ps1
+-a----         9/23/2026      9:32           4294 ire2.ps1
+-a----        10/29/2026      3:47          39628 ip.log
+-a----         9/23/2026      9:47           5910 ire3.ps1
+-a----        10/23/2026     18:17          12854 isearch2.ps1
+-a----        10/29/2026      4:03          11271 ire4.ps1
+-a----        11/20/2026      8:01          43261 iu.log
+-a----         11/2/2026      4:46           1921 ipe.ps1
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 5.8.8.1
+Country   : Russian Federation
+Region    : Saint Petersburg
+City      : Saint Petersburg
+Postal    : 191186
+ISP       : Petersburg Internet Network Ltd.
+ORG       : Petersburg Internet Network ltd.
+ASN       : 34665
+Latitude  : 59.9386349
+Longitude : 30.3141348
+Timezone  : Europe/Moscow
+Original IP : 5.8.8.1
+SHA-256     : 26f6233cb7b552c83916cdd8a8d2614318cd8eabbc8b041bd3523ebf731d8a48
+Saved to    : K:\heily\iu.log
+Latitude  : 59.9386349
+Longitude : 30.3141348
+https://www.google.com/maps?q=59.9386349,30.3141348
+IP        : 5.8.8.1
+Country   : Russia
+null 배열에 대한 인덱스를 만들 수 없습니다..Exception.Message
+IP          : 5.8.8.1
+Country     : RU
+Region      : St. Petersburg
+City        : Saint Petersburg
+Postal      : 195213
+Coordinates : 59.9386,30.3141
+Timezone    : Europe/Moscow
+ORG / ASN   : AS34665 Petersburg Internet Network ltd.
+IP        : 5.8.8.1
+Country   : Russia
+Region    : St.-Petersburg
+City      : St Petersburg
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 5.8.8.1
+Country   : Russia
+Region    : Saint Petersburg
+City      : Sankt-Peterburg
+Postal    : 192283
+Latitude  : 59.82750
+Longitude : 30.42118
+Timezone  : Europe/Moscow
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+PS>종료 오류(Invoke-RestMethod): "기본 연결이 닫혔습니다. SSL/TLS 보안 채널에 대한 트러스트 관계를 설정할 수 없습니다."
+기본 연결이 닫혔습니다. SSL/TLS 보안 채널에 대한 트러스트 관계를 설정할 수 없습니다..Exception.Message
+COMPLETE,,.
+now_Auto_line_command
+non-cmd
+recording...
+The-END
+run-typeing
+
+
+===== IPWHO.IS =====
+IP        : 58.85.2.198
+Country   : Japan
+Region    : Osaka
+City      : Higashiosaka
+Postal    : 577-0801
+ISP       : JCOM Co., Ltd.
+ORG       : JCOM Marketing Co., Ltd.
+ASN       : 9617
+Latitude  : 34.66667
+Longitude : 135.5833311
+Timezone  : Asia/Tokyo
+Original IP : 58.85.2.198
+SHA-256     : 750570ca4ae690e0455d925ebfc6d2b71e4f0310b2de9f7db5aea1ea3a3e6e24
+Saved to    : K:\heily\iu.log
+Latitude  : 34.66667
+Longitude : 135.5833311
+https://www.google.com/maps?q=34.66667,135.5833311
+IP        : 58.85.2.198
+Country   : Japan
+Region    : Osaka
+City      : Higashiosaka
+Postal    : 577-0831
+Latitude  : 34.6518
+Longitude : 135.5722
+Timezone  : Asia/Tokyo
+IP          : 58.85.2.198
+Country     : JP
+Region      : Osaka
+City        : Habikino
+Postal      : 583-0872
+Coordinates : 34.5528,135.5910
+Timezone    : Asia/Tokyo
+ORG / ASN   : AS9617 JCOM Co., Ltd.
+IP        : 58.85.2.198
+Country   : Japan
+Region    : Tokyo
+City      : Chiyoda
+Postal    :
+Latitude  :
+Longitude :
+Timezone  :
+IP        : 58.85.2.198
+Country   : Japan
+Region    : Osaka Prefecture
+City      : Higashiosaka-shi
+Postal    : 578-0934
+Latitude  : 34.66322
+Longitude : 135.60798
+Timezone  : Asia/Tokyo
+
+===== MY PUBLIC IPv4 =====
+My Public IPv4: 122.35.81.83
+PS>종료 오류(Invoke-RestMethod): "기본 연결이 닫혔습니다. SSL/TLS 보안 채널에 대한 트러스트 관계를 설정할 수 없습니다."
+기본 연결이 닫혔습니다. SSL/TLS 보안 채널에 대한 트러스트 관계를 설정할 수 없습니다..Exception.Message
+===== YOUTUBE SEARCH =====
+Search: dlwlrma
+URL: https://www.youtube.com/results?search_query=dlwlrma
