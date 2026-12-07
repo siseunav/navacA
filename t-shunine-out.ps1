@@ -1,272 +1,414 @@
-@'
-Write-Host "To saving history of Sun"
-# 
-# 저장 폴더
-# 
-$SaveDir = "F:\codie\shiny"
 
-Write-Host "new-folder"
+# ============================================================
+# POWERSHELL 5.1
+# POWER SHELL CONSOLE LOGGER
+#
+# LOG:
+#   1. Transcript
+#   2. Error
+#   3. Command
+#   4. PSReadLine History
+#
+# ENCODING:
+#   B = UTF-8 BOM
+#   U = UTF-8 NO BOM
+#
+# ============================================================
 
-if (!(Test-Path -LiteralPath $SaveDir)) {
-    New-Item -ItemType Directory -Path $SaveDir -Force | Out-Null
+$ErrorActionPreference = "Continue"
+
+# ------------------------------------------------------------
+# 0. UTF-8 CONSOLE
+# ------------------------------------------------------------
+
+try {
+    & "$env:SystemRoot\System32\chcp.com" 65001 | Out-Null
+
+    [Console]::InputEncoding =
+        New-Object System.Text.UTF8Encoding($false)
+
+    [Console]::OutputEncoding =
+        New-Object System.Text.UTF8Encoding($false)
+
+    $OutputEncoding =
+        New-Object System.Text.UTF8Encoding($false)
+}
+catch {
+    Write-Host "Console encoding error: $($_.Exception.Message)"
 }
 
-Write-Host "timetoTlB"
-# 
-# 시간 / 파일명
-# 
+# ------------------------------------------------------------
+# 1. SAVE DIRECTORY
+# ------------------------------------------------------------
+
+$SaveDir = "F:\codie\shiny"
+
+Write-Host "Creating save directory..."
+
+if (!(Test-Path -LiteralPath $SaveDir)) {
+    New-Item `
+        -ItemType Directory `
+        -Path $SaveDir `
+        -Force | Out-Null
+}
+
+# ------------------------------------------------------------
+# 2. FILE NAMES
+# ------------------------------------------------------------
+
 $Ts = Get-Date -Format "yyyy-MM-dd_HH-mm-ss"
+
 $TranscriptFile = Join-Path $SaveDir "shiny-sun_$Ts.out"
 $ErrorLog       = Join-Path $SaveDir "Error_$Ts.log"
 $CmdLog         = Join-Path $SaveDir "Command_$Ts.log"
 $HistLog        = Join-Path $SaveDir "History_$Ts.log"
-Write-Host "UTF-8"
-# 
-# UTF-8 선택
-# 
-$ConvertTo = $false
+
+# ------------------------------------------------------------
+# 3. ENCODING SELECTION
+# ------------------------------------------------------------
+
 Write-Host ""
-Write-Host " Console History / Transcript"
+Write-Host "===================================="
+Write-Host " PowerShell Console Logger"
+Write-Host "===================================="
 Write-Host ""
-Write-Host "[B] UTF-8 (BOM)"
-Write-Host "[U] UTF-8 (No BOM)"
-Write-Host "Enter = UTF-8 (BOM)"
+Write-Host "[B] UTF-8 BOM"
+Write-Host "[U] UTF-8 No BOM"
+Write-Host "Enter = UTF-8 BOM"
 Write-Host ""
+
 do {
-    $answer = (Read-Host "선택(B/U)").Trim().ToUpper()
+    $answer = (Read-Host "Select B/U").Trim().ToUpper()
+
     switch ($answer) {
         "" {
-            $ConvertTo = $false
+            $UseNoBom = $false
             $ok = $true
         }
+
         "B" {
-            $ConvertTo = $false
+            $UseNoBom = $false
             $ok = $true
         }
+
         "U" {
-            $ConvertTo = $true
+            $UseNoBom = $true
             $ok = $true
         }
+
         default {
-            Write-Host "B, U 또는 Enter만 입력하세요."
+            Write-Host "Enter B, U or Enter."
             $ok = $false
         }
     }
-} until ($ok)
+}
+until ($ok)
 
-#
-# UTF-8 No BOM 변환
-# 
-Write-Host "UTF-8-ChangeFtn"
-function Convert-ToUtf8NoBom {
+# ------------------------------------------------------------
+# 4. ENCODING OBJECT
+# ------------------------------------------------------------
+
+if ($UseNoBom) {
+    $script:LogEncoding =
+        New-Object System.Text.UTF8Encoding($false)
+}
+else {
+    $script:LogEncoding =
+        New-Object System.Text.UTF8Encoding($true)
+}
+
+# ------------------------------------------------------------
+# 5. UNIFIED FILE APPEND
+# ------------------------------------------------------------
+
+function Add-LogText {
+
     param(
         [Parameter(Mandatory)]
-        [string]$Path
+        [string]$Path,
+
+        [AllowEmptyString()]
+        [string]$Text
     )
+
     try {
-        if (!(Test-Path -LiteralPath $Path)) {
-            return
-        }
-        $text = [System.IO.File]::ReadAllText($Path)
-        $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
-        [System.IO.File]::WriteAllText(
+        $data = $Text + [Environment]::NewLine
+
+        [System.IO.File]::AppendAllText(
             $Path,
-            $text,
-            $utf8NoBom
+            $data,
+            $script:LogEncoding
         )
     }
     catch {
-        Write-Host ""
-        Write-Host "UTF-8-convert-err: $($_.Exception.Message)"
+        Write-Host "Log write error: $($_.Exception.Message)"
     }
 }
-# 
-# Error Log
-# 
-Write-Host "saving-ftn"
+
+# ------------------------------------------------------------
+# 6. ERROR LOG
+# ------------------------------------------------------------
+
 function Save-ErrorLog {
+
     param(
         [object]$ErrorRecord
     )
+
     try {
         $Time = Get-Date -Format "yyyy-MM-dd HH:mm:ss.fff"
-        Add-Content `
-            -LiteralPath $ErrorLog `
-            -Value "^=^" `
-            -Encoding UTF8
-        Add-Content `
-            -LiteralPath $ErrorLog `
-            -Value "TIME : $Time" `
-            -Encoding UTF8
-        Add-Content `
-            -LiteralPath $ErrorLog `
-            -Value "ERROR:" `
-            -Encoding UTF8
-        Add-Content `
-            -LiteralPath $ErrorLog `
-            -Value ($ErrorRecord | Out-String) `
-            -Encoding UTF8
+
+        Add-LogText $ErrorLog "========================================"
+        Add-LogText $ErrorLog "TIME : $Time"
+        Add-LogText $ErrorLog "ERROR:"
+        Add-LogText $ErrorLog ($ErrorRecord | Out-String)
     }
     catch {}
 }
-#
-# Command Log
-#
-Write-Host "CMD-Ftn"
+
+# ------------------------------------------------------------
+# 7. COMMAND LOG
+# ------------------------------------------------------------
+
 function Save-CmdLog {
+
     param(
         [string]$Cmd
     )
-    try {
-        $Time = Get-Date -Format "yyyy-MM-dd HH:mm:ss.fff"
-        Add-Content `
-            -LiteralPath $CmdLog `
-            -Value "[$Time] PS> $Cmd" `
-            -Encoding Unicode
-    }
-    catch {}
+
+    $Time = Get-Date -Format "yyyy-MM-dd HH:mm:ss.fff"
+
+    Add-LogText $CmdLog "[$Time] PS> $Cmd"
 }
-Write-Host "INFO-str"
+
+# ------------------------------------------------------------
+# 8. INITIAL INFORMATION
+# ------------------------------------------------------------
+
 Write-Host ""
+Write-Host "===================================="
 Write-Host " Power_Shell_Console_Logger"
+Write-Host "===================================="
 Write-Host "Time       : $(Get-Date)"
 Write-Host "Transcript : $TranscriptFile"
 Write-Host "Error      : $ErrorLog"
 Write-Host "Command    : $CmdLog"
 Write-Host "History    : $HistLog"
+Write-Host "Encoding   : $(if ($UseNoBom) {'UTF-8 No BOM'} else {'UTF-8 BOM'})"
 Write-Host ""
-Write-Host "Now-ReadLine-INFO"
+
+# ------------------------------------------------------------
+# 9. PSREADLINE INFORMATION
+# ------------------------------------------------------------
+
+$HistoryPath = $null
+
 try {
+
     $PSReadLineModule = Get-Module PSReadLine
+
     if ($PSReadLineModule) {
-        Add-Content `
-            -LiteralPath $ErrorLog `
-            -Value "PSReadLine Version : $($PSReadLineModule.Version)" `
-            -Encoding UTF8
+        Add-LogText $ErrorLog `
+            "PSReadLine Version : $($PSReadLineModule.Version)"
     }
-}
-catch {}
-Write-Host "PSReadLine-loc-file"
-try {
 
     $HistoryPath = (Get-PSReadLineOption).HistorySavePath
 
-    Add-Content `
-        -LiteralPath $HistLog `
-        -Value "HistorySavePath : $HistoryPath" `
-        -Encoding Unicode
+    Add-LogText $HistLog "HistorySavePath : $HistoryPath"
 }
-
 catch {
-
-    $HistoryPath = $null
+    Save-ErrorLog $_
 }
-Write-Host "Transcript-Str"
+
+# ------------------------------------------------------------
+# 10. START TRANSCRIPT
+# ------------------------------------------------------------
+
 $TranscriptStarted = $false
+
 try {
+
     Start-Transcript `
         -Path $TranscriptFile `
         -Append `
-        -Force
+        -Force `
+        -ErrorAction Stop
+
     $TranscriptStarted = $true
 }
 catch {
-    Write-Host "Transcript-err : $($_.Exception.Message)"
+    Write-Host "Transcript error: $($_.Exception.Message)"
     Save-ErrorLog $_
 }
-Write-Host "...ing"
-Write-Host " Power_Shell-Transcript-Started"
-Write-Host " Time : $(Get-Date)"
-Write-Host " TS   : $TranscriptFile"
+
+# ------------------------------------------------------------
+# 11. COMMAND LOOP
+# ------------------------------------------------------------
+
 Write-Host ""
-Write-Host "loop"
+Write-Host "Logger started."
+Write-Host "Type exit to finish."
+Write-Host ""
+
 try {
+
     while ($true) {
+
+        $cmd = $null
+
         try {
             $cmd = Read-Host "PS"
         }
         catch {
-            Write-Host "readline-err-self"
             Save-ErrorLog $_
-            Write-Host ""
-            Write-Host "err : Read-Host"
-            Write-Host $_.Exception.Message
             continue
         }
-Write-Host "non-cmd"
+
         if ([string]::IsNullOrWhiteSpace($cmd)) {
             continue
         }
-Write-Host "recording..."
+
+        # Save command
         Save-CmdLog $cmd
-Write-Host "The-END"
-        if ($cmd.Trim().ToLower() -eq "exit") {
+
+        # Exit
+        if ($cmd.Trim() -match '^(?i:exit)$') {
             break
         }
-Write-Host "run-typeing"
+
+        # Execute command
         try {
-            Invoke-Expression $cmd
+
+            $global:LASTEXITCODE = $null
+
+            $ExecutionErrors = @()
+
+            Invoke-Expression $cmd `
+                2>&1 `
+                -ErrorVariable +ExecutionErrors |
+                Out-Host
+
+            foreach ($ExecutionError in $ExecutionErrors) {
+                Save-ErrorLog $ExecutionError
+            }
+
         }
         catch {
+
             Save-ErrorLog $_
+
             Write-Host ""
-            Write-Host "run-err-cmdline"
+            Write-Host "Command execution error:"
             Write-Host $_.Exception.Message
-        }
-Write-Host "now_Auto_line_command"
-        if ($Error.Count -gt 0) {
-            $LastError = $Error[0]
-            if ($LastError) {
-                Save-ErrorLog $LastError
-            }
         }
     }
 }
 catch {
-Write-Host "ecpt : Whole-loop"
+
     Save-ErrorLog $_
-Write-Host ""
-Write-Host "err : die"
-Write-Host $_.Exception.Message
+
+    Write-Host "Whole loop error:"
+    Write-Host $_.Exception.Message
 }
+
+# ------------------------------------------------------------
+# 12. FINALIZE
+# ------------------------------------------------------------
+
 finally {
-Write-Host "end : cmdline"
-    if($TranscriptStarted) {
+
+    Write-Host ""
+    Write-Host "Finalizing logs..."
+
+    # Stop transcript
+    if ($TranscriptStarted) {
+
         try {
             Stop-Transcript | Out-Null
         }
-        catch {}
+        catch {
+            Save-ErrorLog $_
+        }
     }
-Write-Host "copy : readline"
+
+    # Copy PSReadLine history
     try {
-        if ($HistoryPath -and
-            (Test-Path -LiteralPath $HistoryPath)) {
+
+        if (
+            $HistoryPath -and
+            (Test-Path -LiteralPath $HistoryPath)
+        ) {
+
             Copy-Item `
                 -LiteralPath $HistoryPath `
                 -Destination $HistLog `
-                -Force
+                -Force `
+                -ErrorAction Stop
+
         }
     }
     catch {
         Save-ErrorLog $_
     }
-Write-Host "1"
-    if ($ConvertTo) {
-        Convert-ToUtf8NoBom $TranscriptFile
-        Convert-ToUtf8NoBom $ErrorLog
-        Convert-ToUtf8NoBom $CmdLog
-        Convert-ToUtf8NoBom $HistLog
-Write-Host "변환 완료 : UTF-8 (No BOM)"
+
+    # --------------------------------------------------------
+    # 13. ENCODING NORMALIZATION
+    # --------------------------------------------------------
+
+    if ($UseNoBom) {
+
+        $utf8NoBom =
+            New-Object System.Text.UTF8Encoding($false)
+
+        $LogFiles = @(
+            $TranscriptFile,
+            $ErrorLog,
+            $CmdLog,
+            $HistLog
+        )
+
+        foreach ($LogFile in $LogFiles) {
+
+            try {
+
+                if (Test-Path -LiteralPath $LogFile) {
+
+                    $Content =
+                        [System.IO.File]::ReadAllText($LogFile)
+
+                    [System.IO.File]::WriteAllText(
+                        $LogFile,
+                        $Content,
+                        $utf8NoBom
+                    )
+                }
+            }
+            catch {
+                Write-Host "Encoding conversion error: $LogFile"
+                Write-Host $_.Exception.Message
+            }
+        }
+
+        Write-Host "Encoding: UTF-8 No BOM"
     }
     else {
-Write-Host "저장 완료 : UTF-8 (BOM)"
+        Write-Host "Encoding: UTF-8 BOM"
     }
-    Write-Host "fin. : INFO^^"
+
+    # --------------------------------------------------------
+    # 14. FINAL INFORMATION
+    # --------------------------------------------------------
+
     Write-Host ""
-    Write-Host "succeed"
+    Write-Host "===================================="
+    Write-Host " LOGGER FINISHED"
+    Write-Host "===================================="
+
     Write-Host "Transcript : $TranscriptFile"
     Write-Host "Error      : $ErrorLog"
     Write-Host "Command    : $CmdLog"
     Write-Host "History    : $HistLog"
+
+    Write-Host ""
+    Write-Host "Completed."
 }
-'@ | Set-Content "F:\codie\shiny\shiny_A.ps1" -Encoding Unicode
